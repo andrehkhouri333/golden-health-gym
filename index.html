@@ -1,0 +1,347 @@
+<!--index.html-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Golden Health GYM</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles/global.css">
+    <link rel="stylesheet" href="styles/index.css">
+    <script defer src="scripts/index.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const userData = JSON.parse(localStorage.getItem('userData'));
+            if (userData && userData.username === 'admin') {
+                const nav = document.querySelector('nav ul'); // Adjust selector to match your nav
+                const adminLi = document.createElement('li');
+                adminLi.innerHTML = '<a href="pages/admin.html">Control</a>';
+                nav.appendChild(adminLi);
+            }
+        });
+</script>
+        </head>
+<body>
+<!-- Header -->
+<header class="index-header">
+    <nav>
+        <div class="logo">
+            <img src="photos/logol.png" alt="Golden Health GYM Logo Left" class="logo-left">
+            <h1>Golden Health GYM</h1>
+            <img src="photos/logor.png" alt="Golden Health GYM Logo Right" class="logo-right">
+        </div>
+        <ul>
+            <li><a href="index.html"><i class="fas fa-home"></i> Home</a></li>
+            <li><a href="#about"><i class="fas fa-info-circle"></i> About</a></li>
+            <li><a href="pages/contact.html"><i class="fas fa-envelope"></i> Contact</a></li>
+            <li><a href="#courses"><i class="fas fa-dumbbell"></i> Courses</a></li>
+            <li><a href="#store"><i class="fas fa-shopping-bag"></i> Our Store</a></li>
+            <li><a href="pages/signin.html"><i class="fas fa-user"></i> Log In</a></li>
+        </ul>
+        <div class="hamburger">
+            <i class="fas fa-bars"></i>
+        </div>
+    </nav>
+</header>
+<!-- Hero Section -->
+<section id="home" class="hero">
+    <div class="hero-content">
+        <h2>Transform Your Body, Transform Your Life</h2>
+        <p>Join Golden Health Gym today and achieve your fitness goals with our expert trainers and state-of-the-art facilities.</p>
+        <a class="btn">Get Started</a>
+    </div>
+</section>
+
+<!-- Courses Section -->
+<section id="courses" class="courses">
+    <div class="courses-container">
+        <div class="courses-text">
+            <h2>Courses</h2>
+            <p>Our expert trainers offer a variety of fitness courses designed to help you achieve your goals. Whether you're a beginner or an experienced athlete, we have the perfect training plan for you.</p>
+            <a href="pages/courses.html" class="btn">Show More About Courses</a>
+        </div>
+        <div class="courses-image">
+            <img src="photos/courses.jpg" alt="Training Courses">
+        </div>
+    </div>
+</section>
+
+<!-- Store Section -->
+<section id="store" class="store">
+    <div class="store-container">
+        <div class="store-text">
+            <h2>Our Premium Store</h2>
+            <p>Discover high-quality fitness apparel, equipment, and supplements carefully selected to enhance your workout experience. We offer exclusive products for both men and women to support your fitness journey.</p>
+            <div class="store-buttons">
+                <button id="store-btn" class="btn store-btn">Explore Our Store</button>
+                <a href="pages/dynstore.html" id="user-products-btn" class="btn store-btn">Display Your Products</a>
+            </div>
+        </div>
+        <div class="store-image">
+            <video src="storevid/storevid.mp4" muted autoplay loop></video>
+        </div>
+    </div>
+</section>
+
+<!-- Store Modal -->
+<div id="store-modal" class="store-modal">
+    <div class="modal-content">
+        <span class="close-modal">&times;</span>
+        <div id="main-modal-view">
+            <h3>Welcome to Our Store</h3>
+            <p>Which section would you like to explore?</p>
+            <div class="modal-buttons">
+                <button id="male-btn" class="btn male-btn">Men's Collection</button>
+                <button id="female-btn" class="btn female-btn">Women's Collection</button>
+            </div>
+        </div>
+
+        <!-- Men's Collection Sub-Modal -->
+        <div id="male-modal-view" class="sub-modal-view" style="display:none;">
+            <h3><i class="fas fa-arrow-left back-btn" data-backto="main"></i> Men's Collection</h3>
+            <div class="sub-modal-buttons">
+                <a href="pages/menclothes.html" class="btn sub-btn"><i class="fas fa-tshirt"></i> Clothes</a>
+                <a href="pages/menshoes.html" class="btn sub-btn"><i class="fas fa-shoe-prints"></i> Shoes</a>
+                <a href="pages/accequ.html" class="btn sub-btn"><i class="fas fa-dumbbell"></i> Accessories & Equipment</a>
+                <a href="pages/nutritional.html" class="btn sub-btn"><i class="fas fa-pills"></i> Nutritional Supplements</a>
+            </div>
+        </div>
+
+        <!-- Women's Collection Sub-Modal -->
+        <div id="female-modal-view" class="sub-modal-view" style="display:none;">
+            <h3><i class="fas fa-arrow-left back-btn" data-backto="main"></i> Women's Collection</h3>
+            <div class="sub-modal-buttons">
+                <a href="pages/womenclothes.html" class="btn sub-btn"><i class="fas fa-tshirt"></i> Clothes</a>
+                <a href="pages/womenshoes.html" class="btn sub-btn"><i class="fas fa-shoe-prints"></i> Shoes</a>
+                <a href="pages/accequ.html" class="btn sub-btn"><i class="fas fa-dumbbell"></i> Accessories & Equipment</a>
+                <a href="pages/nutritional.html" class="btn sub-btn"><i class="fas fa-pills"></i> Nutritional Supplements</a>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Ideal Weight Calculator -->
+<section id="weight-calculator" class="weight-calculator">
+    <div class="calculator-container">
+        <div class="calculator-header">
+            <h2><i class="fas fa-weight"></i> Ideal Weight Calculator</h2>
+            <p>Discover your perfect weight range based on your height and gender</p>
+        </div>
+
+        <div class="calculator-form">
+            <div class="input-group">
+                <label for="height"><i class="fas fa-ruler-vertical"></i> Height (cm)</label>
+                <input type="number" id="height" placeholder="Enter your height">
+            </div>
+
+            <div class="input-group">
+                <label for="weight"><i class="fas fa-weight-hanging"></i> Current Weight (kg)</label>
+                <input type="number" id="weight" placeholder="Enter your current weight">
+            </div>
+
+            <div class="input-group">
+                <label><i class="fas fa-venus-mars"></i> Gender</label>
+                <div class="gender-options">
+                    <label class="gender-option">
+                        <input type="radio" name="gender" value="male" checked>
+                        <span><i class="fas fa-mars"></i> Male</span>
+                    </label>
+                    <label class="gender-option">
+                        <input type="radio" name="gender" value="female">
+                        <span><i class="fas fa-venus"></i> Female</span>
+                    </label>
+                </div>
+            </div>
+
+            <button id="calculate-btn" class="btn">Calculate My Ideal Weight</button>
+        </div>
+
+        <div id="result-container" class="result-container hidden">
+            <div class="result-header">
+                <h3><i class="fas fa-chart-line"></i> Your Results</h3>
+            </div>
+
+            <div class="result-grid">
+                <div class="result-card">
+                    <div class="result-icon">
+                        <i class="fas fa-weight"></i>
+                    </div>
+                    <div class="result-content">
+                        <h4>Current Weight</h4>
+                        <p id="current-weight">-- kg</p>
+                    </div>
+                </div>
+
+                <div class="result-card">
+                    <div class="result-icon">
+                        <i class="fas fa-bullseye"></i>
+                    </div>
+                    <div class="result-content">
+                        <h4>Ideal Weight Range</h4>
+                        <p id="ideal-weight">-- kg to -- kg</p>
+                    </div>
+                </div>
+
+                <div class="result-card">
+                    <div class="result-icon">
+                        <i class="fas fa-balance-scale"></i>
+                    </div>
+                    <div class="result-content">
+                        <h4>Weight Difference</h4>
+                        <p id="weight-difference">-- kg</p>
+                    </div>
+                </div>
+
+                <div class="result-card">
+                    <div class="result-icon">
+                        <i class="fas fa-heartbeat"></i>
+                    </div>
+                    <div class="result-content">
+                        <h4>BMI Category</h4>
+                        <p id="bmi-category">--</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="progress-container">
+                <div class="progress-labels">
+                    <span>Underweight</span>
+                    <span>Normal</span>
+                    <span>Overweight</span>
+                    <span>Obese</span>
+                </div>
+                <div class="progress-bar">
+                    <div id="bmi-progress" class="progress-fill"></div>
+                </div>
+                <div class="bmi-marker" id="bmi-marker">
+                    <div class="marker-dot"></div>
+                    <div class="marker-label">Your BMI</div>
+                </div>
+            </div>
+
+            <div class="recommendations">
+                <h4><i class="fas fa-lightbulb"></i> Recommendations</h4>
+                <div id="recommendations-content">
+                    <p>Complete the form to get personalized recommendations based on your ideal weight range.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- About Us Section -->
+<section id="about" class="about-section">
+    <div class="about-container">
+        <div class="about-header">
+            <h2><i class="fas fa-dumbbell"></i> About Golden Health GYM</h2>
+            <p class="subtitle">Your journey to better health starts here</p>
+        </div>
+
+        <div class="about-content">
+            <div class="about-image">
+                <img src="photos/about-us.jpg" alt="Golden Health GYM Facility">
+            </div>
+
+            <div class="about-text">
+                <div class="about-card">
+                    <div class="card-icon">
+                        <i class="fas fa-history"></i>
+                    </div>
+                    <div class="card-content">
+                        <h3>Our Story</h3>
+                        <p>Founded in 2025, Golden Health GYM has evolved from a small local gym into a comprehensive digital fitness platform. We've combined our physical expertise with cutting-edge technology to bring you complete workout solutions, from in-person training to our extensive library of professional training videos accessible anytime, anywhere.</p>
+                    </div>
+                </div>
+
+                <div class="about-card">
+                    <div class="card-icon">
+                        <i class="fas fa-bullseye"></i>
+                    </div>
+                    <div class="card-content">
+                        <h3>Our Mission</h3>
+                        <p>We're committed to being your complete fitness partner. Beyond our ideal weight calculator, we offer over 6 structured training programs with step-by-step video guidance for all fitness levels. Whether you're into strength training, cardio, yoga, or HIIT, our certified trainers guide you through every movement with crystal-clear instructional videos.</p>
+                    </div>
+                </div>
+
+                <div class="about-card">
+                    <div class="card-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <div class="card-content">
+                        <h3>Our Digital Store</h3>
+                        <p>Improve your fitness with premium gym equipment from our online store. We carefully select high-performance sportswear, professional equipment, and scientifically formulated nutritional supplements. Our online platform allows you to experience a gym in your home, with clear product images.</p>
+                    </div>
+                </div>
+
+                <div class="about-card">
+                    <div class="card-icon">
+                        <i class="fas fa-heartbeat"></i>
+                    </div>
+                    <div class="card-content">
+                        <h3>Why Choose Us</h3>
+                        <p>Golden Health GYM offers an unmatched ecosystem for fitness enthusiasts. From our interactive tools like the weight calculator, to comprehensive video courses, to a fully-stocked online store - we provide everything you need in one place. Our members enjoy exclusive discounts on apparel, equipment, and supplements when they enroll in our training programs.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="about-stats">
+            <div class="stat-item">
+                <div class="stat-number" data-count="250">250</div>
+                <div class="stat-label">Members</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-number" data-count="3">3</div>
+                <div class="stat-label">Certified Trainers</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-number" data-count="7">7</div>
+                <div class="stat-label">Years Experience</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-number" data-count="6">6</div>
+                <div class="stat-label">Fitness Programs</div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Footer -->
+<footer>
+    <div class="footer-content">
+        <div class="footer-section">
+            <h3>Golden Health GYM</h3>
+            <p>Your premier destination for fitness and wellness in the city.</p>
+            <div class="social-icons">
+                <a href="#"><i class="fab fa-facebook-f"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+                <a href="#"><i class="fab fa-youtube"></i></a>
+            </div>
+        </div>
+        <div class="footer-section">
+            <h3>Quick Links</h3>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="#about">About Us</a></li>
+                <li><a href="#courses">Courses</a></li>
+                <li><a href="#store">Our Store</a></li>
+            </ul>
+        </div>
+        <div class="footer-section">
+            <h3>Contact Info</h3>
+            <p><i class="fas fa-map-marker-alt"></i> Palestine - Nablus - Opposite An-Najah National University</p>
+            <p><i class="fas fa-phone"></i> 0599-1328-2813</p>
+            <p><i class="fas fa-envelope"></i> goldenhealth1328@gmail.com</p>
+        </div>
+    </div>
+    <div class="footer-bottom">
+        <p>&copy; 2025 Golden Health GYM. All rights reserved.</p>
+    </div>
+</footer>
+
+
+<div class="message-container" id="messageContainer"></div>
+
+</body>
+</html>

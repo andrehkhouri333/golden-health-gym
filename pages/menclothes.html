@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Men's Clothing - Golden Health GYM Store</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="../styles/store.css">
+</head>
+<body>
+<!-- Header with Cart -->
+<header class="store-header">
+    <div class="logo">
+        <i class="fas fa-store"></i>
+        <span>Golden Health GYM Store</span>
+    </div>
+    <div class="cart-icon">
+        <i class="fas fa-shopping-cart"></i>
+        <span id="cart-count">0</span>
+    </div>
+</header>
+
+<!-- Main Content -->
+<main class="store-container">
+    <h1>Men's Clothing Collection</h1>
+
+    <!-- Product 1 (with color options) -->
+    <div class="product-card">
+        <div class="product-images">
+            <img id="product1-main" src="../fe-male/malec1.jpg" alt="Performance T-Shirt">
+            <div class="color-options">
+                <div class="color-option blue active" data-image="malec1.jpg" data-product="1"></div>
+                <div class="color-option gray" data-image="malec2.jpg" data-product="1"></div>
+                <div class="color-option green" data-image="malec3.jpg" data-product="1"></div>
+            </div>
+        </div>
+        <div class="product-details">
+            <h2>Performance Training T-Shirt</h2>
+            <p class="price">$29.99</p>
+            <p class="description">High-performance moisture-wicking fabric with UV protection. Perfect for intense workouts.</p>
+            <div class="size-selector">
+                <label>Size:</label>
+                <select>
+                    <option>S</option>
+                    <option>M</option>
+                    <option>L</option>
+                    <option>XL</option>
+                    <option>XXL</option>
+                </select>
+            </div>
+            <div class="quantity-selector">
+                <label>Quantity:</label>
+                <input type="number" min="1" value="1" class="quantity-input">
+            </div>
+            <button class="add-to-cart" data-product-id="1">Add to Cart</button>
+        </div>
+    </div>
+
+    <!-- Product 2 (no color options) -->
+    <div class="product-card">
+        <div class="product-images">
+            <img src="../fe-male/malec4.jpg" alt="Compression Shirt">
+        </div>
+        <div class="product-details">
+            <h2>Compression Training Shirt</h2>
+            <p class="price">$34.99</p>
+            <p class="description">Muscle-support compression fabric enhances performance and recovery.</p>
+            <div class="size-selector">
+                <label>Size:</label>
+                <select>
+                    <option>S</option>
+                    <option>M</option>
+                    <option>L</option>
+                    <option>XL</option>
+                    <option>XXL</option>
+                </select>
+            </div>
+            <div class="quantity-selector">
+                <label>Quantity:</label>
+                <input type="number" min="1" value="1" class="quantity-input">
+            </div>
+            <button class="add-to-cart" data-product-id="2">Add to Cart</button>
+        </div>
+    </div>
+
+    <!-- Product 3 (no color options) -->
+    <div class="product-card">
+        <div class="product-images">
+            <img src="../fe-male/malec5.jpg" alt="Gym Shorts">
+        </div>
+        <div class="product-details">
+            <h2>Training Tank Top</h2>
+            <p class="price">$24.99</p>
+            <p class="description">Lightweight and breathable for maximum comfort during workouts.</p>
+            <div class="size-selector">
+                <label>Size:</label>
+                <select>
+                    <option>S</option>
+                    <option>M</option>
+                    <option>L</option>
+                    <option>XL</option>
+                    <option>XXL</option>
+                </select>
+            </div>
+            <div class="quantity-selector">
+                <label>Quantity:</label>
+                <input type="number" min="1" value="1" class="quantity-input">
+            </div>
+            <button class="add-to-cart" data-product-id="5">Add to Cart</button>
+        </div>
+    </div>
+
+    <!-- Product 4 (with color options) -->
+    <div class="product-card">
+        <div class="product-images">
+            <img id="product3-main" src="../fe-male/malec9.jpg" alt="Training Tank Top">
+            <div class="color-options">
+                <div class="color-option white active" data-image="malec9.jpg" data-product="3"></div>
+                <div class="color-option blue" data-image="malec10.jpg" data-product="3"></div>
+                <div class="color-option gray" data-image="malec11.jpg" data-product="3"></div>
+            </div>
+        </div>
+        <div class="product-details">
+            <h2>Performance Gym Shorts</h2>
+            <p class="price">$39.99</p>
+            <p class="description">Lightweight, breathable shorts with built-in liner for maximum comfort during workouts.</p>
+            <div class="size-selector">
+                <label>Size:</label>
+                <select>
+                    <option>S</option>
+                    <option>M</option>
+                    <option>L</option>
+                    <option>XL</option>
+                    <option>XXL</option>
+                </select>
+            </div>
+            <div class="quantity-selector">
+                <label>Quantity:</label>
+                <input type="number" min="1" value="1" class="quantity-input">
+            </div>
+            <button class="add-to-cart" data-product-id="3">Add to Cart</button>
+        </div>
+    </div>
+
+    <!-- Product 5 (no color options) -->
+    <div class="product-card">
+        <div class="product-images">
+            <img src="../fe-male/malec6.jpg" alt="Training Hoodie">
+        </div>
+        <div class="product-details">
+            <h2>Training Hoodie</h2>
+            <p class="price">$49.99</p>
+            <p class="description">Warm-up or cool down in style with our moisture-wicking training hoodie.</p>
+            <div class="size-selector">
+                <label>Size:</label>
+                <select>
+                    <option>S</option>
+                    <option>M</option>
+                    <option>L</option>
+                    <option>XL</option>
+                    <option>XXL</option>
+                </select>
+            </div>
+            <div class="quantity-selector">
+                <label>Quantity:</label>
+                <input type="number" min="1" value="1" class="quantity-input">
+            </div>
+            <button class="add-to-cart" data-product-id="6">Add to Cart</button>
+        </div>
+    </div>
+
+    <!-- Product 6 (no color options) -->
+    <div class="product-card">
+        <div class="product-images">
+            <img src="../fe-male/malec7.jpg" alt="Compression Pants">
+        </div>
+        <div class="product-details">
+            <h2>Compression Training Pants</h2>
+            <p class="price">$44.99</p>
+            <p class="description">Enhance performance and recovery with our muscle-support compression pants.</p>
+            <div class="size-selector">
+                <label>Size:</label>
+                <select>
+                    <option>S</option>
+                    <option>M</option>
+                    <option>L</option>
+                    <option>XL</option>
+                    <option>XXL</option>
+                </select>
+            </div>
+            <div class="quantity-selector">
+                <label>Quantity:</label>
+                <input type="number" min="1" value="1" class="quantity-input">
+            </div>
+            <button class="add-to-cart" data-product-id="7">Add to Cart</button>
+        </div>
+    </div>
+
+    <!-- Product 7 (no color options) -->
+    <div class="product-card">
+        <div class="product-images">
+            <img src="../fe-male/malec8.jpg" alt="Workout Joggers">
+        </div>
+        <div class="product-details">
+            <h2>Performance Joggers</h2>
+            <p class="price">$54.99</p>
+            <p class="description">Stylish and functional joggers with zippered pockets for your essentials.</p>
+            <div class="size-selector">
+                <label>Size:</label>
+                <select>
+                    <option>S</option>
+                    <option>M</option>
+                    <option>L</option>
+                    <option>XL</option>
+                    <option>XXL</option>
+                </select>
+            </div>
+            <div class="quantity-selector">
+                <label>Quantity:</label>
+                <input type="number" min="1" value="1" class="quantity-input">
+            </div>
+            <button class="add-to-cart" data-product-id="8">Add to Cart</button>
+        </div>
+    </div>
+</main>
+
+<!-- Shopping Cart Modal -->
+<div id="cart-modal" class="modal">
+    <div class="modal-content">
+        <span class="close-modal">&times;</span>
+        <h2>Your Shopping Cart</h2>
+        <div id="cart-items" class="cart-items">
+            <!-- Cart items will be added here dynamically -->
+            <p class="empty-cart">Your cart is empty</p>
+        </div>
+        <div class="cart-total">
+            <p>Total: <span id="cart-total-price">$0.00</span></p>
+        </div>
+        <button id="checkout-btn" class="checkout-btn">Proceed to Checkout</button>
+    </div>
+</div>
+
+<!-- Login Required Modal -->
+<div id="login-modal" class="modal">
+    <div class="modal-content">
+        <span class="close-modal">&times;</span>
+        <h2>Login Required</h2>
+        <p>You need to be logged in to add items to your cart.</p>
+        <a href="../pages/signin.html" class="login-btn">Login Now</a>
+    </div>
+</div>
+
+<!-- Checkout Modal -->
+<div id="checkout-modal" class="modal">
+    <div class="modal-content">
+        <span class="close-modal">&times;</span>
+        <h2>Checkout</h2>
+        <form id="checkout-form">
+            <p>This is a simulated checkout for the university project. No card details are collected and no payment is processed.</p>
+            <button type="submit" class="confirm-order-btn">Confirm Demo Order</button>
+        </form>
+    </div>
+</div>
+
+<!-- Order Confirmation Modal -->
+<div id="confirmation-modal" class="modal">
+    <div class="modal-content confirmation-content">
+        <div class="confirmation-icon">
+            <i class="fas fa-check-circle"></i>
+        </div>
+        <h2>Demo Order Confirmed!</h2>
+        <p>Demo completed. No payment was processed and no real order was placed.</p>
+        <button id="continue-shopping" class="continue-btn">Continue Shopping</button>
+    </div>
+</div>
+
+<footer>
+    <p>Golden Health GYM &copy; 2025 | Men Clothes Store</p>
+</footer>
+
+<script src="../scripts/store.js"></script>
+</body>
+</html>

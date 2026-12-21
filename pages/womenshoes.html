@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Women's Shoes - Golden Health GYM Store</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="../styles/store.css">
+</head>
+<body>
+<!-- Header with Cart -->
+<header class="store-header">
+    <div class="logo">
+        <i class="fas fa-store"></i>
+        <span>Golden Health GYM Store</span>
+    </div>
+    <div class="cart-icon">
+        <i class="fas fa-shopping-cart"></i>
+        <span id="cart-count">0</span>
+    </div>
+</header>
+
+<!-- Main Content -->
+<main class="store-container">
+    <h1>Women's Shoes Collection</h1>
+
+    <!-- Product 1 (with color options) -->
+    <div class="product-card">
+        <div class="product-images">
+            <img id="product1-main" src="../fe-male/females1.jpg" alt="Training Shoes">
+            <div class="color-options">
+                <div class="color-option black active" data-image="females1.jpg" data-product="1"></div>
+                <div class="color-option white" data-image="females2.jpg" data-product="1"></div>
+            </div>
+        </div>
+        <div class="product-details">
+            <h2>Performance Training Shoes</h2>
+            <p class="price">$79.99</p>
+            <p class="description">Versatile training shoes with stable platform for all types of workouts.</p>
+            <div class="size-selector">
+                <label>Size:</label>
+                <select>
+                    <option>5</option>
+                    <option>6</option>
+                    <option>7</option>
+                    <option>8</option>
+                    <option>9</option>
+                </select>
+            </div>
+            <div class="quantity-selector">
+                <label>Quantity:</label>
+                <input type="number" min="1" value="1" class="quantity-input">
+            </div>
+            <button class="add-to-cart" data-product-id="1">Add to Cart</button>
+        </div>
+    </div>
+
+    <!-- Product 2 -->
+    <div class="product-card">
+        <div class="product-images">
+            <img src="../fe-male/females3.jpg" alt="Running Shoes">
+        </div>
+        <div class="product-details">
+            <h2>Lightweight Running Shoes</h2>
+            <p class="price">$89.99</p>
+            <p class="description">Breathable running shoes with responsive cushioning for optimal performance.</p>
+            <div class="size-selector">
+                <label>Size:</label>
+                <select>
+                    <option>5</option>
+                    <option>6</option>
+                    <option>7</option>
+                    <option>8</option>
+                    <option>9</option>
+                </select>
+            </div>
+            <div class="quantity-selector">
+                <label>Quantity:</label>
+                <input type="number" min="1" value="1" class="quantity-input">
+            </div>
+            <button class="add-to-cart" data-product-id="3">Add to Cart</button>
+        </div>
+    </div>
+
+    <!-- Product 3 (with color options) -->
+    <div class="product-card">
+        <div class="product-images">
+            <img id="product3-main" src="../fe-male/females4.jpg" alt="Cross-Training Shoes">
+            <div class="color-options">
+                <div class="color-option ivory active" data-image="females4.jpg" data-product="3"></div>
+                <div class="color-option gray" data-image="females5.jpg" data-product="3"></div>
+            </div>
+        </div>
+        <div class="product-details">
+            <h2>Women Cross-Training Shoes</h2>
+            <p class="price">$74.99</p>
+            <p class="description">Durable shoes designed for both cardio and strength training sessions.</p>
+            <div class="size-selector">
+                <label>Size:</label>
+                <select>
+                    <option>5</option>
+                    <option>6</option>
+                    <option>7</option>
+                    <option>8</option>
+                    <option>9</option>
+                </select>
+            </div>
+            <div class="quantity-selector">
+                <label>Quantity:</label>
+                <input type="number" min="1" value="1" class="quantity-input">
+            </div>
+            <button class="add-to-cart" data-product-id="4">Add to Cart</button>
+        </div>
+    </div>
+
+    <!-- Product 4 -->
+    <div class="product-card">
+        <div class="product-images">
+            <img src="../fe-male/females6.jpg" alt="Minimalist Shoes">
+        </div>
+        <div class="product-details">
+            <h2>Women Minimalist Training Shoes</h2>
+            <p class="price">$69.99</p>
+            <p class="description">Flexible, low-profile shoes for natural movement during workouts.</p>
+            <div class="size-selector">
+                <label>Size:</label>
+                <select>
+                    <option>5</option>
+                    <option>6</option>
+                    <option>7</option>
+                    <option>8</option>
+                    <option>9</option>
+                </select>
+            </div>
+            <div class="quantity-selector">
+                <label>Quantity:</label>
+                <input type="number" min="1" value="1" class="quantity-input">
+            </div>
+            <button class="add-to-cart" data-product-id="6">Add to Cart</button>
+        </div>
+    </div>
+
+    <!-- Product 5 (with color options) -->
+    <div class="product-card">
+        <div class="product-images">
+            <img id="product5-main" src="../fe-male/females7.jpg" alt="Lifting Shoes">
+            <div class="color-options">
+                <div class="color-option gray active" data-image="females7.jpg" data-product="5"></div>
+                <div class="color-option black" data-image="females8.jpg" data-product="5"></div>
+            </div>
+        </div>
+        <div class="product-details">
+            <h2>Women Weightlifting Shoes</h2>
+            <p class="price">$99.99</p>
+            <p class="description">Stable lifting shoes with raised heel for proper form and power transfer.</p>
+            <div class="size-selector">
+                <label>Size:</label>
+                <select>
+                    <option>5</option>
+                    <option>6</option>
+                    <option>7</option>
+                    <option>8</option>
+                    <option>9</option>
+                </select>
+            </div>
+            <div class="quantity-selector">
+                <label>Quantity:</label>
+                <input type="number" min="1" value="1" class="quantity-input">
+            </div>
+            <button class="add-to-cart" data-product-id="7">Add to Cart</button>
+        </div>
+    </div>
+
+    <!-- Product 6 -->
+    <div class="product-card">
+        <div class="product-images">
+            <img src="../fe-male/females9.jpg" alt="Premium Running Shoes">
+        </div>
+        <div class="product-details">
+            <h2>Women Premium Running Shoes</h2>
+            <p class="price">$119.99</p>
+            <p class="description">High-performance running shoes with advanced cushioning technology.</p>
+            <div class="size-selector">
+                <label>Size:</label>
+                <select>
+                    <option>5</option>
+                    <option>6</option>
+                    <option>7</option>
+                    <option>8</option>
+                    <option>9</option>
+                </select>
+            </div>
+            <div class="quantity-selector">
+                <label>Quantity:</label>
+                <input type="number" min="1" value="1" class="quantity-input">
+            </div>
+            <button class="add-to-cart" data-product-id="9">Add to Cart</button>
+        </div>
+    </div>
+</main>
+
+<!-- Shopping Cart Modal -->
+<div id="cart-modal" class="modal">
+    <div class="modal-content">
+        <span class="close-modal">&times;</span>
+        <h2>Your Shopping Cart</h2>
+        <div id="cart-items" class="cart-items">
+            <!-- Cart items will be added here dynamically -->
+            <p class="empty-cart">Your cart is empty</p>
+        </div>
+        <div class="cart-total">
+            <p>Total: <span id="cart-total-price">$0.00</span></p>
+        </div>
+        <button id="checkout-btn" class="checkout-btn">Proceed to Checkout</button>
+    </div>
+</div>
+
+<!-- Login Required Modal -->
+<div id="login-modal" class="modal">
+    <div class="modal-content">
+        <span class="close-modal">&times;</span>
+        <h2>Login Required</h2>
+        <p>You need to be logged in to add items to your cart.</p>
+        <a href="../pages/signin.html" class="login-btn">Login Now</a>
+    </div>
+</div>
+
+<!-- Checkout Modal -->
+<div id="checkout-modal" class="modal">
+    <div class="modal-content">
+        <span class="close-modal">&times;</span>
+        <h2>Checkout</h2>
+        <form id="checkout-form">
+            <p>This is a simulated checkout for the university project. No card details are collected and no payment is processed.</p>
+            <button type="submit" class="confirm-order-btn">Confirm Demo Order</button>
+        </form>
+    </div>
+</div>
+
+<!-- Order Confirmation Modal -->
+<div id="confirmation-modal" class="modal">
+    <div class="modal-content confirmation-content">
+        <div class="confirmation-icon">
+            <i class="fas fa-check-circle"></i>
+        </div>
+        <h2>Demo Order Confirmed!</h2>
+        <p>Demo completed. No payment was processed and no real order was placed.</p>
+        <button id="continue-shopping" class="continue-btn">Continue Shopping</button>
+    </div>
+</div>
+
+<footer>
+    <p>Golden Health GYM &copy; 2025 | Women Shoes Store</p>
+</footer>
+
+<script src="../scripts/store.js"></script>
+</body>
+</html>

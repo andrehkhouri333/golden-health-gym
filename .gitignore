@@ -1,0 +1,14 @@
+.idea/
+.vscode/
+.env
+.env.*
+!.env.example
+php/db.local.php
+*.log
+*.dump
+*.bak
+dyn/*
+!dyn/.gitkeep
+photos/products/*
+!photos/products/.gitkeep
+!photos/products/default-product.jpg

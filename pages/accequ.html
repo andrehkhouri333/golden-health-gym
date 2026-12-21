@@ -1,0 +1,516 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Accessories - Golden Health GYM Store</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="../styles/store.css">
+</head>
+<body>
+<!-- Header with Cart -->
+<header class="store-header">
+    <div class="logo">
+        <i class="fas fa-store"></i>
+        <span>Golden Health GYM Store</span>
+    </div>
+    <div class="cart-icon">
+        <i class="fas fa-shopping-cart"></i>
+        <span id="cart-count">0</span>
+    </div>
+</header>
+
+<!-- Main Content -->
+<main class="store-container">
+    <h1>Gym Accessories Collection</h1>
+
+    <!-- Product 1 (ae1-ae4) -->
+    <div class="product-card">
+        <div class="product-images">
+            <img id="product1-main" src="../fe-male/ae1.jpg" alt="Gym Bag">
+            <div class="color-options">
+                <div class="color-option beige active" data-image="ae1.jpg" data-product="1"></div>
+                <div class="color-option navy" data-image="ae2.jpg" data-product="1"></div>
+                <div class="color-option blue" data-image="ae3.jpg" data-product="1"></div>
+                <div class="color-option red" data-image="ae4.jpg" data-product="1"></div>
+            </div>
+        </div>
+        <div class="product-details">
+            <h2>sports caps</h2>
+            <p class="price">$14.99</p>
+            <p class="description">Sports caps are breathable, adjustable hats designed for comfort and sun protection during athletic activities.</p>
+            <div class="size-selector">
+                <label>Brand:</label>
+                <select>
+                    <option>Nike</option>
+                    <option>Adidas</option>
+                    <option>Rebook</option>
+                </select>
+            </div>
+            <div class="quantity-selector">
+                <label>Quantity:</label>
+                <input type="number" min="1" value="1" class="quantity-input">
+            </div>
+            <button class="add-to-cart" data-product-id="1">Add to Cart</button>
+        </div>
+    </div>
+
+    <!-- Product 2 (ae5-ae6) -->
+    <div class="product-card">
+        <div class="product-images">
+            <img id="product2-main" src="../fe-male/ae5.jpg" alt="Resistance Bands">
+            <div class="color-options">
+                <div class="color-option purple active" data-image="ae5.jpg" data-product="2"></div>
+                <div class="color-option pink" data-image="ae6.jpg" data-product="2"></div>
+            </div>
+        </div>
+        <div class="product-details">
+            <h2>Premium Gym Bag</h2>
+            <p class="price">$49.99</p>
+            <p class="description">Spacious gym bag with multiple compartments and durable water-resistant material.</p>
+            <div class="size-selector">
+                <label>Brand:</label>
+                <select>
+                    <option>Nike</option>
+                    <option>Adidas</option>
+                    <option>Rebook</option>
+                </select>
+            </div>
+            <div class="quantity-selector">
+                <label>Quantity:</label>
+                <input type="number" min="1" value="1" class="quantity-input">
+            </div>
+            <button class="add-to-cart" data-product-id="2">Add to Cart</button>
+        </div>
+    </div>
+
+    <!-- Product 3 (ae7) -->
+    <div class="product-card">
+        <div class="product-images">
+            <img src="../fe-male/ae7.jpg" alt="Foam Roller">
+        </div>
+        <div class="product-details">
+            <h2>sports backpack</h2>
+            <p class="price">$34.99</p>
+            <p class="description">Lightweight and durable bag designed to carry athletic gear, featuring multiple compartments and padded straps for comfort and organization.</p>
+            <div class="size-selector">
+                <label>Brand:</label>
+                <select>
+                    <option>Nike</option>
+                    <option>Adidas</option>
+                    <option>Rebook</option>
+                </select>
+            </div>
+            <div class="quantity-selector">
+                <label>Quantity:</label>
+                <input type="number" min="1" value="1" class="quantity-input">
+            </div>
+            <button class="add-to-cart" data-product-id="3">Add to Cart</button>
+        </div>
+    </div>
+
+    <!-- Product 4 (ae8-ae9) -->
+    <div class="product-card">
+        <div class="product-images">
+            <img id="product4-main" src="../fe-male/ae8.jpg" alt="Yoga Mat">
+            <div class="color-options">
+                <div class="color-option white active" data-image="ae8.jpg" data-product="4"></div>
+                <div class="color-option black" data-image="ae9.jpg" data-product="4"></div>
+            </div>
+        </div>
+        <div class="product-details">
+            <h2>sports socks</h2>
+            <p class="price">$9.99</p>
+            <p class="description">Sports socks are cushioned, breathable socks designed to provide comfort and support during physical activities.</p>
+            <div class="size-selector">
+                <label>Brand:</label>
+                <select>
+                    <option>Nike</option>
+                    <option>Adidas</option>
+                    <option>Rebook</option>
+                </select>
+            </div>
+            <div class="quantity-selector">
+                <label>Quantity:</label>
+                <input type="number" min="1" value="1" class="quantity-input">
+            </div>
+            <button class="add-to-cart" data-product-id="4">Add to Cart</button>
+        </div>
+    </div>
+
+    <!-- Product 5 (ae10-ae11) -->
+    <div class="product-card">
+        <div class="product-images">
+            <img id="product5-main" src="../fe-male/ae10.jpg" alt="Training Gloves">
+            <div class="color-options">
+                <div class="color-option multi-pink active" data-image="ae10.jpg" data-product="5"></div>
+                <div class="color-option multi-blue" data-image="ae11.jpg" data-product="5"></div>
+            </div>
+        </div>
+        <div class="product-details">
+            <h2>Headband</h2>
+            <p class="price">$4.99</p>
+            <p class="description">A headband is a stretchable band worn around the head to keep hair and sweat away during sports or workouts.</p>
+            <div class="size-selector">
+                <label>Brand:</label>
+                <select>
+                    <option>Nike</option>
+                    <option>Adidas</option>
+                    <option>Rebook</option>
+                </select>
+            </div>
+            <div class="quantity-selector">
+                <label>Quantity:</label>
+                <input type="number" min="1" value="1" class="quantity-input">
+            </div>
+            <button class="add-to-cart" data-product-id="5">Add to Cart</button>
+        </div>
+    </div>
+
+    <!-- Product 6 (ae12-ae14) -->
+    <div class="product-card">
+        <div class="product-images">
+            <img id="product6-main" src="../fe-male/ae12.jpg" alt="Jump Rope">
+            <div class="color-options">
+                <div class="color-option green active" data-image="ae12.jpg" data-product="6"></div>
+                <div class="color-option red" data-image="ae13.jpg" data-product="6"></div>
+                <div class="color-option purple" data-image="ae14.jpg" data-product="6"></div>
+            </div>
+        </div>
+        <div class="product-details">
+            <h2>sports water bottle</h2>
+            <p class="price">$14.99</p>
+            <p class="description">A sports water bottle is a durable, reusable bottle designed for easy hydration during workouts and outdoor activities.</p>
+            <div class="size-selector">
+                <label>Brand:</label>
+                <select>
+                    <option>Nike</option>
+                    <option>Adidas</option>
+                    <option>Rebook</option>
+                </select>
+            </div>
+            <div class="quantity-selector">
+                <label>Quantity:</label>
+                <input type="number" min="1" value="1" class="quantity-input">
+            </div>
+            <button class="add-to-cart" data-product-id="6">Add to Cart</button>
+        </div>
+    </div>
+
+    <!-- Product 7 (ae15-ae20) -->
+    <div class="product-card">
+        <div class="product-images">
+            <img id="product7-main" src="../fe-male/ae15.jpeg" alt="Water Bottle">
+            <div class="color-options">
+                <div class="color-option teal active" data-image="ae15.jpeg" data-product="7"></div>
+                <div class="color-option blue" data-image="ae16.jpeg" data-product="7"></div>
+                <div class="color-option black" data-image="ae17.jpeg" data-product="7"></div>
+                <div class="color-option white" data-image="ae18.jpeg" data-product="7"></div>
+                <div class="color-option pink" data-image="ae19.jpeg" data-product="7"></div>
+                <div class="color-option sandybrown" data-image="ae20.jpeg" data-product="7"></div>
+            </div>
+        </div>
+        <div class="product-details">
+            <h2>Insulated Water Bottle</h2>
+            <p class="price">$22.99</p>
+            <p class="description">32oz stainless steel bottle keeps drinks cold for 24 hours.</p>
+            <div class="size-selector">
+                <label>Brand:</label>
+                <select>
+                    <option>Nike</option>
+                    <option>Adidas</option>
+                    <option>Rebook</option>
+                </select>
+            </div>
+            <div class="quantity-selector">
+                <label>Quantity:</label>
+                <input type="number" min="1" value="1" class="quantity-input">
+            </div>
+            <button class="add-to-cart" data-product-id="7">Add to Cart</button>
+        </div>
+    </div>
+
+    <!-- Product 8 (ae21-ae24) -->
+    <div class="product-card">
+        <div class="product-images">
+            <img id="product8-main" src="../fe-male/ae21.jpg" alt="Headband">
+            <div class="color-options">
+                <div class="color-option pink active" data-image="ae21.jpg" data-product="8"></div>
+                <div class="color-option cyan" data-image="ae22.jpg" data-product="8"></div>
+                <div class="color-option yellow" data-image="ae23.jpg" data-product="8"></div>
+                <div class="color-option black" data-image="ae24.jpg" data-product="8"></div>
+            </div>
+        </div>
+        <div class="product-details">
+            <h2>Jump Rope</h2>
+            <p class="price">$4.99</p>
+            <p class="description">Adjustable length with ball bearings for smooth rotation.</p>
+            <div class="size-selector">
+                <label>Brand:</label>
+                <select>
+                    <option>Nike</option>
+                    <option>Adidas</option>
+                    <option>Rebook</option>
+                </select>
+            </div>
+            <div class="quantity-selector">
+                <label>Quantity:</label>
+                <input type="number" min="1" value="1" class="quantity-input">
+            </div>
+            <button class="add-to-cart" data-product-id="8">Add to Cart</button>
+        </div>
+    </div>
+
+    <!-- Product 9 (ae25-ae27) -->
+    <div class="product-card">
+        <div class="product-images">
+            <img id="product9-main" src="../fe-male/ae25.jpg" alt="Grip Pads">
+            <div class="color-options">
+                <div class="color-option gray active" data-image="ae25.jpg" data-product="9"></div>
+                <div class="color-option multi-primary" data-image="ae26.jpg" data-product="9"></div>
+                <div class="color-option black" data-image="ae27.jpg" data-product="9"></div>
+            </div>
+        </div>
+        <div class="product-details">
+            <h2>Resistance Bands Set</h2>
+            <p class="price">$29.99</p>
+            <p class="description">3-piece set with varying resistance levels for full-body workouts.</p>
+            <div class="size-selector">
+                <label>Brand:</label>
+                <select>
+                    <option>Nike</option>
+                    <option>Adidas</option>
+                    <option>Rebook</option>
+                </select>
+            </div>
+            <div class="quantity-selector">
+                <label>Quantity:</label>
+                <input type="number" min="1" value="1" class="quantity-input">
+            </div>
+            <button class="add-to-cart" data-product-id="9">Add to Cart</button>
+        </div>
+    </div>
+
+    <!-- Product 10 (ae28-ae29) -->
+    <div class="product-card">
+        <div class="product-images">
+            <img id="product10-main" src="../fe-male/ae28.jpg" alt="Ankle Weights">
+            <div class="color-options">
+                <div class="color-option pink active" data-image="ae28.jpg" data-product="10"></div>
+                <div class="color-option black" data-image="ae29.jpg" data-product="10"></div>
+            </div>
+        </div>
+        <div class="product-details">
+            <h2>Neoprene Waist Trainer</h2>
+            <p class="price">$24.99</p>
+            <p class="description">Give me a one-line description in English for Neoprene Waist Trainer</p>
+            <div class="size-selector">
+                <label>Brand:</label>
+                <select>
+                    <option>Nike</option>
+                    <option>Adidas</option>
+                    <option>Rebook</option>
+                </select>
+            </div>
+            <div class="quantity-selector">
+                <label>Quantity:</label>
+                <input type="number" min="1" value="1" class="quantity-input">
+            </div>
+            <button class="add-to-cart" data-product-id="10">Add to Cart</button>
+        </div>
+    </div>
+
+    <!-- Product 11 (ae30-ae32) -->
+    <div class="product-card">
+        <div class="product-images">
+            <img id="product11-main" src="../fe-male/ae30.jpg" alt="Resistance Tube">
+            <div class="color-options">
+                <div class="color-option blue active" data-image="ae30.jpg" data-product="11"></div>
+                <div class="color-option orange" data-image="ae31.jpg" data-product="11"></div>
+                <div class="color-option pink" data-image="ae32.jpg" data-product="11"></div>
+            </div>
+        </div>
+        <div class="product-details">
+            <h2>Training Gloves</h2>
+            <p class="price">$19.99</p>
+            <p class="description">Padded palms and wrist support for comfortable lifting.</p>
+            <div class="size-selector">
+                <label>Brand:</label>
+                <select>
+                    <option>Nike</option>
+                    <option>Adidas</option>
+                    <option>Rebook</option>
+                </select>
+            </div>
+            <div class="quantity-selector">
+                <label>Quantity:</label>
+                <input type="number" min="1" value="1" class="quantity-input">
+            </div>
+            <button class="add-to-cart" data-product-id="11">Add to Cart</button>
+        </div>
+    </div>
+
+    <!-- Product 12 (ae33) -->
+    <div class="product-card">
+        <div class="product-images">
+            <img src="../fe-male/ae33.jpg" alt="Massage Ball">
+        </div>
+        <div class="product-details">
+            <h2>Grip Strengthener</h2>
+            <p class="price">$9.99</p>
+            <p class="description">Durable A-shaped hand grip made of stainless steel with a sweat-absorbent handle. Ideal for strengthening hands and forearms.</p>
+            <div class="size-selector">
+                <label>Brand:</label>
+                <select>
+                    <option>Nike</option>
+                    <option>Adidas</option>
+                    <option>Rebook</option>
+                </select>
+            </div>
+            <div class="quantity-selector">
+                <label>Quantity:</label>
+                <input type="number" min="1" value="1" class="quantity-input">
+            </div>
+            <button class="add-to-cart" data-product-id="12">Add to Cart</button>
+        </div>
+    </div>
+
+    <!-- Product 13 (ae34) -->
+    <div class="product-card">
+        <div class="product-images">
+            <img src="../fe-male/ae34.jpg" alt="Gym Towel">
+        </div>
+        <div class="product-details">
+            <h2>Mini Ab Wheel</h2>
+            <p class="price">$12.99</p>
+            <p class="description">The Mini Ab Wheel is a compact exercise tool designed to strengthen and tone the core muscles through rolling movements.</p>
+            <div class="size-selector">
+                <label>Brand:</label>
+                <select>
+                    <option>Nike</option>
+                    <option>Adidas</option>
+                    <option>Rebook</option>
+                </select>
+            </div>
+            <div class="quantity-selector">
+                <label>Quantity:</label>
+                <input type="number" min="1" value="1" class="quantity-input">
+            </div>
+            <button class="add-to-cart" data-product-id="13">Add to Cart</button>
+        </div>
+    </div>
+
+    <!-- Product 14 (ae35) -->
+    <div class="product-card">
+        <div class="product-images">
+            <img src="../fe-male/ae35.jpg" alt="Waist Trainer">
+        </div>
+        <div class="product-details">
+            <h2>Training Push-up</h2>
+            <p class="price">$29.99</p>
+            <p class="description">Adjustable belt for core warmth and support during workouts.</p>
+            <div class="size-selector">
+                <label>Brand:</label>
+                <select>
+                    <option>Nike</option>
+                    <option>Adidas</option>
+                    <option>Rebook</option>
+                </select>
+            </div>
+            <div class="quantity-selector">
+                <label>Quantity:</label>
+                <input type="number" min="1" value="1" class="quantity-input">
+            </div>
+            <button class="add-to-cart" data-product-id="14">Add to Cart</button>
+        </div>
+    </div>
+
+    <!-- Product 15 (ae36-ae39) -->
+    <div class="product-card">
+        <div class="product-images">
+            <img id="product15-main" src="../fe-male/ae36.jpg" alt="Gym Belt">
+            <div class="color-options">
+                <div class="color-option pink active" data-image="ae36.jpg" data-product="15"></div>
+                <div class="color-option beige" data-image="ae37.jpg" data-product="15"></div>
+                <div class="color-option blue" data-image="ae38.jpg" data-product="15"></div>
+                <div class="color-option black" data-image="ae39.jpg" data-product="15"></div>
+            </div>
+        </div>
+        <div class="product-details">
+            <h2>Non-Slip Yoga Mat</h2>
+            <p class="price">$19.99</p>
+            <p class="description">6mm thick mat with superior grip for all types of workouts.</p>
+            <div class="size-selector">
+                <label>Brand:</label>
+                <select>
+                    <option>Nike</option>
+                    <option>Adidas</option>
+                    <option>Rebook</option>
+                </select>
+            </div>
+            <div class="quantity-selector">
+                <label>Quantity:</label>
+                <input type="number" min="1" value="1" class="quantity-input">
+            </div>
+            <button class="add-to-cart" data-product-id="15">Add to Cart</button>
+        </div>
+    </div>
+</main>
+
+<!-- Shopping Cart Modal -->
+<div id="cart-modal" class="modal">
+    <div class="modal-content">
+        <span class="close-modal">&times;</span>
+        <h2>Your Shopping Cart</h2>
+        <div id="cart-items" class="cart-items">
+            <!-- Cart items will be added here dynamically -->
+            <p class="empty-cart">Your cart is empty</p>
+        </div>
+        <div class="cart-total">
+            <p>Total: <span id="cart-total-price">$0.00</span></p>
+        </div>
+        <button id="checkout-btn" class="checkout-btn">Proceed to Checkout</button>
+    </div>
+</div>
+
+<!-- Login Required Modal -->
+<div id="login-modal" class="modal">
+    <div class="modal-content">
+        <span class="close-modal">&times;</span>
+        <h2>Login Required</h2>
+        <p>You need to be logged in to add items to your cart.</p>
+        <a href="../pages/signin.html" class="login-btn">Login Now</a>
+    </div>
+</div>
+
+<!-- Checkout Modal -->
+<div id="checkout-modal" class="modal">
+    <div class="modal-content">
+        <span class="close-modal">&times;</span>
+        <h2>Checkout</h2>
+        <form id="checkout-form">
+            <p>This is a simulated checkout for the university project. No card details are collected and no payment is processed.</p>
+            <button type="submit" class="confirm-order-btn">Confirm Demo Order</button>
+        </form>
+    </div>
+</div>
+
+<!-- Order Confirmation Modal -->
+<div id="confirmation-modal" class="modal">
+    <div class="modal-content confirmation-content">
+        <div class="confirmation-icon">
+            <i class="fas fa-check-circle"></i>
+        </div>
+        <h2>Demo Order Confirmed!</h2>
+        <p>Demo completed. No payment was processed and no real order was placed.</p>
+        <button id="continue-shopping" class="continue-btn">Continue Shopping</button>
+    </div>
+</div>
+
+<footer>
+    <p>Golden Health GYM &copy; 2025 | Accessories And Equipments Store</p>
+</footer>
+
+<script src="../scripts/store.js"></script>
+</body>
+</html>

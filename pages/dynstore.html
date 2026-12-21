@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Your Products | Golden Health GYM</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="../styles/dynstore.css">
+</head>
+<body>
+
+<!-- Notification Container -->
+<div id="notification" class="notification hidden"></div>
+
+<main class="dynstore-container">
+    <div class="dynstore-header">
+        <h1><i class="fas fa-store"></i> Your Products</h1>
+        <p>Manage and showcase your sports products here</p>
+        <button id="add-product-btn" class="btn add-product-btn">
+            <i class="fas fa-plus"></i> Add Product
+        </button>
+    </div>
+
+    <div id="products-grid" class="products-grid">
+        <!-- Products will be loaded here dynamically -->
+    </div>
+
+    <!-- Add Product Modal -->
+    <div id="add-product-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <h2><i class="fas fa-plus-circle"></i> Add New Product</h2>
+            <form id="product-form" enctype="multipart/form-data">
+                <div class="form-group">
+                    <label for="product-name"><i class="fas fa-tag"></i> Product Name</label>
+                    <input type="text" id="product-name" name="product-name" required>
+                </div>
+                <div class="form-group">
+                    <label for="product-price"><i class="fas fa-dollar-sign"></i> Price</label>
+                    <input type="number" id="product-price" name="product-price" step="0.01" min="0" required>
+                </div>
+                <div class="form-group">
+                    <label for="product-description"><i class="fas fa-align-left"></i> Description</label>
+                    <textarea id="product-description" name="product-description" rows="3" required></textarea>
+                </div>
+                <div class="form-group">
+                    <label for="product-quantity"><i class="fas fa-boxes"></i> Quantity</label>
+                    <input type="number" id="product-quantity" name="product-quantity" min="1" required>
+                </div>
+                <div class="form-group">
+                    <label for="product-image"><i class="fas fa-image"></i> Product Image</label>
+                    <input type="file" id="product-image" name="product-image" accept="image/*" required>
+                    <div class="image-preview" id="image-preview"></div>
+                </div>
+                <button type="submit" class="btn submit-btn">
+                    <i class="fas fa-check"></i> Add Product
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Edit Product Modal -->
+    <div id="edit-product-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <h2><i class="fas fa-edit"></i> Edit Product</h2>
+            <form id="edit-product-form" enctype="multipart/form-data">
+                <input type="hidden" id="edit-product-id" name="product-id">
+                <div class="form-group">
+                    <label for="edit-product-name"><i class="fas fa-tag"></i> Product Name</label>
+                    <input type="text" id="edit-product-name" name="product-name" required>
+                </div>
+                <div class="form-group">
+                    <label for="edit-product-price"><i class="fas fa-dollar-sign"></i> Price</label>
+                    <input type="number" id="edit-product-price" name="product-price" step="0.01" min="0" required>
+                </div>
+                <div class="form-group">
+                    <label for="edit-product-description"><i class="fas fa-align-left"></i> Description</label>
+                    <textarea id="edit-product-description" name="product-description" rows="3" required></textarea>
+                </div>
+                <div class="form-group">
+                    <label for="edit-product-quantity"><i class="fas fa-boxes"></i> Quantity</label>
+                    <input type="number" id="edit-product-quantity" name="product-quantity" min="1" required>
+                </div>
+                <div class="form-group">
+                    <label for="edit-product-image"><i class="fas fa-image"></i> Product Image</label>
+                    <input type="file" id="edit-product-image" name="product-image" accept="image/*">
+                    <div class="image-preview" id="edit-image-preview"></div>
+                </div>
+                <div class="form-actions">
+                    <button type="submit" class="btn save-btn">
+                        <i class="fas fa-save"></i> Save Changes
+                    </button>
+                    <button type="button" id="delete-product-btn" class="btn delete-btn">
+                        <i class="fas fa-trash"></i> Delete Product
+                    </button>
+                </div>
+            </form>
+        </div>
+    </div>
+</main>
+
+<footer>
+    <p>Golden Health GYM &copy; 2025 | Display Your Products</p>
+</footer>
+
+<script src="../scripts/dynstore.js"></script>
+</body>
+</html>

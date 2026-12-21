@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PowerFit Gym - Member Access</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="../styles/signin.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Oswald:wght@500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+<div class="container">
+    <div class="welcome-section">
+        <img src="../photos/ghglogo.jpg" alt="Golden Health GYM Logo" class="logo">
+        <h1>Welcome to Golden Health</h1>
+        <p>Join our community of fitness enthusiasts and take the first step towards a healthier, stronger you. Track your progress, connect with trainers, and achieve your fitness goals.</p>
+        <div class="social-icons">
+            <a href="#" class="social-icon facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" class="social-icon google"><i class="fab fa-google"></i></a>
+            <a href="#" class="social-icon apple"><i class="fab fa-apple"></i></a>
+        </div>
+    </div>
+
+    <div class="form-section">
+        <div class="form-container">
+            <div class="form-header">
+                <h2>Member Access</h2>
+                <p>Sign in to your account or join us today</p>
+            </div>
+
+            <div class="tab-buttons">
+                <button class="tab-btn active" data-tab="signin">Sign In</button>
+                <button class="tab-btn" data-tab="signup">Sign Up</button>
+            </div>
+
+            <div class="progress-bar">
+                <div class="progress" id="progressBar"></div>
+            </div>
+
+            <!-- Sign In Form -->
+            <form id="signin-form" class="form active">
+                <div class="form-group">
+                    <label for="signin-username">Username</label>
+                    <input type="text" id="signin-username" class="form-control" placeholder="Enter your username" required>
+                    <i class="fas fa-user input-icon"></i>
+                </div>
+                <div class="form-group">
+                    <label for="signin-password">Password</label>
+                    <input type="password" id="signin-password" class="form-control" placeholder="Enter your password" required>
+                    <i class="fas fa-lock input-icon"></i>
+                </div>
+                <div class="forgot-password">
+                    <a href="#">Forgot password?</a>
+                </div>
+                <button type="submit" class="btn">Sign In</button>
+                <div class="social-login">
+                    <p>Or sign in with</p>
+                    <div class="social-icons">
+                        <a href="#" class="social-icon facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="social-icon google"><i class="fab fa-google"></i></a>
+                        <a href="#" class="social-icon apple"><i class="fab fa-apple"></i></a>
+                    </div>
+                </div>
+            </form>
+
+            <!-- Sign Up Form -->
+            <form id="signup-form" class="form">
+                <div class="form-group">
+                    <label for="signup-username">Username</label>
+                    <input type="text" id="signup-username" class="form-control" placeholder="Choose a username" required>
+                    <i class="fas fa-user input-icon"></i>
+                </div>
+                <div class="form-group">
+                    <label for="signup-email">Email</label>
+                    <input type="email" id="signup-email" class="form-control" placeholder="Enter your email" required>
+                    <i class="fas fa-envelope input-icon"></i>
+                </div>
+                <div class="form-group">
+                    <label for="signup-password">Password</label>
+                    <input type="password" id="signup-password" class="form-control" placeholder="Create a password" required>
+                    <i class="fas fa-lock input-icon"></i>
+                    <div class="password-strength" id="passwordStrength"></div>
+                </div>
+                <div class="form-group">
+                    <label for="signup-gender">Gender</label>
+                    <select id="signup-gender" class="form-control" required>
+                        <option value="" disabled selected>Select your gender</option>
+                        <option value="male">Male</option>
+                        <option value="female">Female</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="signup-dob">Date of Birth</label>
+                    <input type="date" id="signup-dob" class="form-control" required>
+                </div>
+                <div class="fitness-data">
+                    <div class="form-group">
+                        <label for="signup-age">Age</label>
+                        <input type="number" id="signup-age" class="form-control" placeholder="Years" min="16" max="100" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="signup-height">Height (cm)</label>
+                        <input type="number" id="signup-height" class="form-control" placeholder="cm" min="100" max="250" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="signup-weight">Weight (kg)</label>
+                        <input type="number" id="signup-weight" class="form-control" placeholder="kg" min="30" max="300" step="0.1" required>
+                    </div>
+                </div>
+                <div class="bmi-display" id="bmiDisplay">
+                    <p>Your BMI</p>
+                    <div class="bmi-value" id="bmiValue">--</div>
+                    <div class="bmi-category" id="bmiCategory"></div>
+                </div>
+                <button type="submit" class="btn">Get Started</button>
+            </form>
+        </div>
+    </div>
+</div>
+
+<div class="message-container" id="messageContainer"></div>
+
+<!-- Password Reset Modal -->
+<div class="password-reset-modal" id="passwordResetModal">
+    <div class="password-reset-content">
+        <span class="close-reset-modal">&times;</span>
+        <div class="reset-icon">
+            <i class="fas fa-key"></i>
+        </div>
+        <h2>Reset Your Password</h2>
+        <div class="username-display" id="usernameDisplay"></div>
+        <form id="reset-password-form">
+            <div class="form-group">
+                <label for="reset-email">Email Address</label>
+                <input type="email" id="reset-email" required>
+                <i class="fas fa-envelope input-icon"></i>
+                <div class="email-verification" id="emailVerification"></div>
+            </div>
+            <div class="form-group">
+                <label for="new-password">New Password</label>
+                <input type="password" id="new-password" required>
+                <i class="fas fa-lock input-icon"></i>
+                <div class="toggle-password" id="toggleNewPassword">
+                    <i class="fas fa-eye"></i>
+                </div>
+                <div class="password-strength" id="resetPasswordStrength"></div>
+            </div>
+            <div class="form-group">
+                <label for="confirm-password">Confirm New Password</label>
+                <input type="password" id="confirm-password" required>
+                <i class="fas fa-lock input-icon"></i>
+                <div class="toggle-password" id="toggleConfirmPassword">
+                    <i class="fas fa-eye"></i>
+                </div>
+                <div class="password-match" id="passwordMatch"></div>
+            </div>
+            <button type="submit" class="btn" id="resetPasswordBtn" disabled>Update Password</button>
+        </form>
+    </div>
+</div>
+
+<script src="../scripts/signin.js"></script>
+</body>
+</html>

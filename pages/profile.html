@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Profile - PowerFit Gym</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="../styles/index.css">
+  <link rel="stylesheet" href="../styles/profile.css">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Oswald:wght@500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+<div class="profile-container">
+  <div class="profile-header">
+    <div class="profile-avatar" id="profileAvatar">PF</div>
+    <div class="profile-info">
+      <h2 id="profileUsername">Username</h2>
+      <p id="welcomeMessage">Welcome</p>
+    </div>
+  </div>
+
+  <div class="profile-stats">
+    <div class="stat-card">
+      <h3>BMI</h3>
+      <p id="currentBMI">--</p>
+    </div>
+    <div class="stat-card">
+      <h3>Height</h3>
+      <p id="currentHeight">-- cm</p>
+    </div>
+    <div class="stat-card">
+      <h3>Weight</h3>
+      <p id="currentWeight">-- kg</p>
+    </div>
+  </div>
+
+  <div class="profile-details">
+    <div>
+      <div class="detail-section">
+        <h3>Personal Information</h3>
+        <div class="detail-item">
+          <div class="detail-label">Username</div>
+          <div class="detail-value" id="profileName">Username</div>
+        </div>
+        <div class="detail-item">
+          <div class="detail-label">Email</div>
+          <div class="detail-value" id="profileEmail">user@example.com</div>
+        </div>
+        <div class="detail-item">
+          <div class="detail-label">Gender</div>
+          <div class="detail-value" id="profileGender">--</div>
+        </div>
+        <div class="detail-item">
+          <div class="detail-label">Date of Birth</div>
+          <div class="detail-value" id="profileDob">--</div>
+        </div>
+        <div class="detail-item">
+          <div class="detail-label">Age</div>
+          <div class="detail-value" id="profileAge">--</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <button class="edit-btn" id="editProfileBtn">
+    <i class="fas fa-edit"></i> Edit Profile
+  </button>
+
+  <button class="password-btn" id="changePasswordBtn">
+    <i class="fas fa-lock"></i> Change Password
+  </button>
+
+  <div class="edit-form" id="editProfileForm">
+    <h3>Edit Profile Information</h3>
+    <div class="form-group">
+      <label for="edit-email">Email</label>
+      <input type="email" id="edit-email" class="form-control" placeholder="Enter your email" required>
+    </div>
+    <div class="form-group">
+      <label for="edit-gender">Gender</label>
+      <select id="edit-gender" class="form-control" required>
+        <option value="male">Male</option>
+        <option value="female">Female</option>
+      </select>
+    </div>
+    <div class="form-group">
+      <label for="edit-dob">Date of Birth</label>
+      <input type="date" id="edit-dob" class="form-control" required>
+    </div>
+    <div class="form-group">
+      <label for="edit-height">Height (cm)</label>
+      <input type="number" id="edit-height" class="form-control" placeholder="Enter height in cm" min="100" max="250" required>
+    </div>
+    <div class="form-group">
+      <label for="edit-weight">Weight (kg)</label>
+      <input type="number" id="edit-weight" class="form-control" placeholder="Enter weight in kg" min="30" max="300" step="0.1" required>
+    </div>
+    <div class="form-actions">
+      <button class="cancel-btn" id="cancelEditBtn">Cancel</button>
+      <button class="save-btn" id="saveProfileBtn">Save Changes</button>
+    </div>
+  </div>
+
+  <div class="password-form" id="changePasswordForm">
+    <h3>Change Password</h3>
+    <div class="form-group">
+      <label for="current-password">Current Password</label>
+      <input type="password" id="current-password" class="form-control" placeholder="Enter current password" required>
+    </div>
+    <div class="form-group">
+      <label for="new-password">New Password</label>
+      <input type="password" id="new-password" class="form-control" placeholder="Enter new password" required>
+      <div class="password-strength" id="passwordStrength"></div>
+    </div>
+    <div class="form-group">
+      <label for="confirm-password">Confirm New Password</label>
+      <input type="password" id="confirm-password" class="form-control" placeholder="Confirm new password" required>
+    </div>
+    <div class="form-actions">
+      <button class="cancel-btn" id="cancelPasswordBtn">Cancel</button>
+      <button class="save-btn" id="savePasswordBtn">Change Password</button>
+    </div>
+  </div>
+</div>
+
+<script src="../scripts/profile.js"></script>
+</body>
+</html>

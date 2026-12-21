@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nutritional Products - Golden Health GYM Store</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="../styles/store.css">
+</head>
+<body>
+<!-- Header with Cart -->
+<header class="store-header">
+    <div class="logo">
+        <i class="fas fa-store"></i>
+        <span>Golden Health GYM Store</span>
+    </div>
+    <div class="cart-icon">
+        <i class="fas fa-shopping-cart"></i>
+        <span id="cart-count">0</span>
+    </div>
+</header>
+
+<!-- Main Content -->
+<main class="store-container">
+    <h1>Nutritional Products</h1>
+
+    <!-- Product 1 -->
+    <div class="product-card">
+        <div class="product-images">
+            <img src="../fe-male/nu1.jpg" alt="Whey Protein">
+        </div>
+        <div class="product-details">
+            <h2>Premium Whey Protein</h2>
+            <p class="price">$39.99</p>
+            <p class="description">High-quality whey protein isolate with 25g protein per serving for muscle recovery and growth.</p>
+            <div class="size-selector">
+                <label>Flavor:</label>
+                <select>
+                    <option>Chocolate</option>
+                    <option>Lemon Lime</option>
+                    <option>Green Apple</option>
+                    <option>Fruit Punch</option>
+                    <option>Watermelon</option>
+                </select>
+            </div>
+            <div class="quantity-selector">
+                <label>Quantity:</label>
+                <input type="number" min="1" value="1" class="quantity-input">
+            </div>
+            <button class="add-to-cart" data-product-id="1">Add to Cart</button>
+        </div>
+    </div>
+
+    <!-- Product 2 -->
+    <div class="product-card">
+        <div class="product-images">
+            <img src="../fe-male/nu2.jpg" alt="BCAA Supplement">
+        </div>
+        <div class="product-details">
+            <h2>BCAA Amino Acids</h2>
+            <p class="price">$29.99</p>
+            <p class="description">2:1:1 ratio of Branched Chain Amino Acids to support muscle recovery and reduce fatigue.</p>
+            <div class="size-selector">
+                <label>Flavor:</label>
+                <select>
+                    <option>Chocolate</option>
+                    <option>Lemon Lime</option>
+                    <option>Green Apple</option>
+                    <option>Fruit Punch</option>
+                    <option>Watermelon</option>
+                </select>
+            </div>
+            <div class="quantity-selector">
+                <label>Quantity:</label>
+                <input type="number" min="1" value="1" class="quantity-input">
+            </div>
+            <button class="add-to-cart" data-product-id="2">Add to Cart</button>
+        </div>
+    </div>
+
+    <!-- Product 3 -->
+    <div class="product-card">
+        <div class="product-images">
+            <img src="../fe-male/nu3.jpg" alt="Pre-Workout">
+        </div>
+        <div class="product-details">
+            <h2>Energy Pre-Workout</h2>
+            <p class="price">$34.99</p>
+            <p class="description">Powerful pre-workout formula with caffeine and beta-alanine for intense training sessions.</p>
+            <div class="size-selector">
+                <label>Flavor:</label>
+                <select>
+                    <option>Chocolate</option>
+                    <option>Lemon Lime</option>
+                    <option>Green Apple</option>
+                    <option>Fruit Punch</option>
+                    <option>Watermelon</option>
+                </select>
+            </div>
+            <div class="quantity-selector">
+                <label>Quantity:</label>
+                <input type="number" min="1" value="1" class="quantity-input">
+            </div>
+            <button class="add-to-cart" data-product-id="3">Add to Cart</button>
+        </div>
+    </div>
+
+    <!-- Product 4 -->
+    <div class="product-card">
+        <div class="product-images">
+            <img src="../fe-male/nu4.jpg" alt="Mass Gainer">
+        </div>
+        <div class="product-details">
+            <h2>Weight Gainer</h2>
+            <p class="price">$49.99</p>
+            <p class="description">High-calorie formula with protein and carbs to support muscle mass gain.</p>
+            <div class="size-selector">
+                <label>Flavor:</label>
+                <select>
+                    <option>Chocolate</option>
+                    <option>Lemon Lime</option>
+                    <option>Green Apple</option>
+                    <option>Fruit Punch</option>
+                    <option>Watermelon</option>
+                </select>
+            </div>
+            <div class="quantity-selector">
+                <label>Quantity:</label>
+                <input type="number" min="1" value="1" class="quantity-input">
+            </div>
+            <button class="add-to-cart" data-product-id="4">Add to Cart</button>
+        </div>
+    </div>
+
+    <!-- Product 5 -->
+    <div class="product-card">
+        <div class="product-images">
+            <img src="../fe-male/nu5.jpg" alt="Creatine Monohydrate">
+        </div>
+        <div class="product-details">
+            <h2>Creatine Monohydrate</h2>
+            <p class="price">$24.99</p>
+            <p class="description">Pure creatine monohydrate to increase strength and power output during workouts.</p>
+            <div class="size-selector">
+                <label>Flavor:</label>
+                <select>
+                    <option>Chocolate</option>
+                    <option>Lemon Lime</option>
+                    <option>Green Apple</option>
+                    <option>Fruit Punch</option>
+                    <option>Watermelon</option>
+                </select>
+            </div>
+            <div class="quantity-selector">
+                <label>Quantity:</label>
+                <input type="number" min="1" value="1" class="quantity-input">
+            </div>
+            <button class="add-to-cart" data-product-id="5">Add to Cart</button>
+        </div>
+    </div>
+
+    <!-- Product 6 -->
+    <div class="product-card">
+        <div class="product-images">
+            <img src="../fe-male/nu6.jpg" alt="Multivitamin">
+        </div>
+        <div class="product-details">
+            <h2>Complete Multivitamin</h2>
+            <p class="price">$19.99</p>
+            <p class="description">Comprehensive multivitamin formula with essential vitamins and minerals for active lifestyles.</p>
+            <div class="size-selector">
+                <label>Flavor:</label>
+                <select>
+                    <option>Chocolate</option>
+                    <option>Lemon Lime</option>
+                    <option>Green Apple</option>
+                    <option>Fruit Punch</option>
+                    <option>Watermelon</option>
+                </select>
+            </div>
+            <div class="quantity-selector">
+                <label>Quantity:</label>
+                <input type="number" min="1" value="1" class="quantity-input">
+            </div>
+            <button class="add-to-cart" data-product-id="6">Add to Cart</button>
+        </div>
+    </div>
+</main>
+
+<!-- Shopping Cart Modal -->
+<div id="cart-modal" class="modal">
+    <div class="modal-content">
+        <span class="close-modal">&times;</span>
+        <h2>Your Shopping Cart</h2>
+        <div id="cart-items" class="cart-items">
+            <!-- Cart items will be added here dynamically -->
+            <p class="empty-cart">Your cart is empty</p>
+        </div>
+        <div class="cart-total">
+            <p>Total: <span id="cart-total-price">$0.00</span></p>
+        </div>
+        <button id="checkout-btn" class="checkout-btn">Proceed to Checkout</button>
+    </div>
+</div>
+
+<!-- Login Required Modal -->
+<div id="login-modal" class="modal">
+    <div class="modal-content">
+        <span class="close-modal">&times;</span>
+        <h2>Login Required</h2>
+        <p>You need to be logged in to add items to your cart.</p>
+        <a href="../pages/signin.html" class="login-btn">Login Now</a>
+    </div>
+</div>
+
+<!-- Checkout Modal -->
+<div id="checkout-modal" class="modal">
+    <div class="modal-content">
+        <span class="close-modal">&times;</span>
+        <h2>Checkout</h2>
+        <form id="checkout-form">
+            <p>This is a simulated checkout for the university project. No card details are collected and no payment is processed.</p>
+            <button type="submit" class="confirm-order-btn">Confirm Demo Order</button>
+        </form>
+    </div>
+</div>
+
+<!-- Order Confirmation Modal -->
+<div id="confirmation-modal" class="modal">
+    <div class="modal-content confirmation-content">
+        <div class="confirmation-icon">
+            <i class="fas fa-check-circle"></i>
+        </div>
+        <h2>Demo Order Confirmed!</h2>
+        <p>Demo completed. No payment was processed and no real order was placed.</p>
+        <button id="continue-shopping" class="continue-btn">Continue Shopping</button>
+    </div>
+</div>
+
+<footer>
+    <p>Golden Health GYM &copy; 2025 | Nutritional Products Store</p>
+</footer>
+
+<script src="../scripts/store.js"></script>
+</body>
+</html>

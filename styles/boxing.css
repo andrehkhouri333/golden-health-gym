@@ -1,0 +1,1314 @@
+/*!* Shared CSS for all strength training pages *!*/
+/*:root {*/
+/*    --dark-bg: rgba(0, 0, 0, 0.9);*/
+/*    --navy-dark: #1a1a2e;*/
+/*    --navy-light: #16213e;*/
+/*    --pure-white: white;*/
+/*    --text-light: #a1a1a1;*/
+/*    --glass-light: rgba(255, 255, 255, 0.1);*/
+/*    --glass-medium: rgba(255, 255, 255, 0.2);*/
+/*    --text-gray: #b8b8b8;*/
+/*    --accent-red: #ff7b7b;*/
+/*    --accent-blue: #7bb4ff;*/
+/*    --accent-green: #7bff8f;*/
+/*    --accent-orange: #ffb37b;*/
+/*    --icon-gray: #aaa;*/
+/*}*/
+
+/** {*/
+/*    margin: 0;*/
+/*    padding: 0;*/
+/*    box-sizing: border-box;*/
+/*    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;*/
+/*}*/
+
+/*body {*/
+/*    background: var(--dark-bg);*/
+/*    color: var(--pure-white);*/
+/*    padding: 20px;*/
+/*    line-height: 1.6;*/
+/*}*/
+
+/*header {*/
+/*    margin-bottom: 30px;*/
+/*    padding: 20px 0;*/
+/*    background: var(--navy-dark);*/
+/*    border-radius: 10px;*/
+/*    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);*/
+/*}*/
+
+
+/*!* Navigation Bar Styles *!*/
+/*.navbar {*/
+/*    background: linear-gradient(to right, #1a1a2e, #16213e);*/
+/*    padding: 15px 0;*/
+/*    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);*/
+/*    !* Removed position: sticky and top: 0 *!*/
+/*    z-index: 100;*/
+/*}*/
+
+/*.nav-container {*/
+/*    display: flex;*/
+/*    justify-content: center;*/
+/*    max-width: 1200px;*/
+/*    margin: 0 auto;*/
+/*    padding: 0 20px;*/
+/*}*/
+
+/*.nav-menu {*/
+/*    display: flex;*/
+/*    gap: 10px;*/
+/*    list-style: none;*/
+/*    margin: 0;*/
+/*    padding: 0;*/
+/*}*/
+
+/*.nav-item {*/
+/*    position: relative;*/
+/*}*/
+
+/*.nav-link {*/
+/*    color: white;*/
+/*    text-decoration: none;*/
+/*    padding: 12px 20px;*/
+/*    border-radius: 6px;*/
+/*    font-weight: 600;*/
+/*    font-size: 1rem;*/
+/*    transition: all 0.3s ease;*/
+/*    display: flex;*/
+/*    align-items: center;*/
+/*    gap: 8px;*/
+/*    background-color: rgba(255, 255, 255, 0.1);*/
+/*}*/
+
+/*.nav-link:hover {*/
+/*    background-color: rgba(255, 255, 255, 0.2);*/
+/*    transform: translateY(-2px);*/
+/*}*/
+
+/*!* Unique active button styles *!*/
+/*.nav-link.active.arm-shoulder {*/
+/*    background-color: #4CAF50; !* Green *!*/
+/*    box-shadow: 0 4px 8px rgba(76, 175, 80, 0.3);*/
+/*}*/
+
+/*.nav-link.active.back-chest {*/
+/*    background-color: #2196F3; !* Blue *!*/
+/*    box-shadow: 0 4px 8px rgba(33, 150, 243, 0.3);*/
+/*}*/
+
+/*.nav-link.active.leg-exercises {*/
+/*    background-color: #FF9800; !* Orange *!*/
+/*    box-shadow: 0 4px 8px rgba(255, 152, 0, 0.3);*/
+/*}*/
+
+/*.nav-link.active.abdominal {*/
+/*    background-color: #9C27B0; !* Purple *!*/
+/*    box-shadow: 0 4px 8px rgba(156, 39, 176, 0.3);*/
+/*}*/
+
+/*.nav-link i {*/
+/*    font-size: 1.1rem;*/
+/*}*/
+
+/*@media (max-width: 768px) {*/
+/*    .nav-container {*/
+/*        overflow-x: auto;*/
+/*        padding-bottom: 10px;*/
+/*        justify-content: flex-start;*/
+/*    }*/
+
+/*    .nav-menu {*/
+/*        gap: 5px;*/
+/*    }*/
+
+/*    .nav-link {*/
+/*        padding: 10px 15px;*/
+/*        font-size: 0.9rem;*/
+/*    }*/
+/*}*/
+
+/*h1 {*/
+/*    font-size: 2.5rem;*/
+/*    margin-bottom: 10px;*/
+/*    background: linear-gradient(to right, var(--accent-red), var(--accent-blue));*/
+/*    -webkit-background-clip: text;*/
+/*    background-clip: text;*/
+/*    color: transparent;*/
+/*    display: flex;*/
+/*    justify-content: center;*/
+/*    align-items: center;*/
+/*    gap: 10px;*/
+/*}*/
+
+/*.subtitle {*/
+/*    color: var(--text-light);*/
+/*    font-size: 1.1rem;*/
+/*}*/
+
+/*.video-grid {*/
+/*    display: grid;*/
+/*    grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));*/
+/*    gap: 25px;*/
+/*    margin-bottom: 40px;*/
+/*}*/
+
+/*.exercise-card {*/
+/*    background: var(--navy-light);*/
+/*    border-radius: 10px;*/
+/*    overflow: hidden;*/
+/*    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.4);*/
+/*    transition: transform 0.3s ease, box-shadow 0.3s ease;*/
+/*    cursor: pointer;*/
+/*}*/
+
+/*.exercise-card:hover {*/
+/*    transform: translateY(-5px);*/
+/*    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.5);*/
+/*}*/
+
+/*.exercise-card.completed {*/
+/*    border: 2px solid var(--accent-green);*/
+/*}*/
+
+/*.video-container {*/
+/*    position: relative;*/
+/*    !*padding-top: 56.25%; !* 16:9 Aspect Ratio *!*!*/
+/*    padding-top: 100%;*/
+/*}*/
+
+/*video {*/
+/*    position: absolute;*/
+/*    top: 0;*/
+/*    left: 0;*/
+/*    width: 100%;*/
+/*    height: 100%;*/
+/*    object-fit: cover;*/
+/*}*/
+
+/*.exercise-info {*/
+/*    padding: 20px;*/
+/*}*/
+
+/*.exercise-title {*/
+/*    font-size: 1.3rem;*/
+/*    margin-bottom: 15px;*/
+/*    color: var(--pure-white);*/
+/*    display: flex;*/
+/*    align-items: center;*/
+/*    gap: 10px;*/
+/*}*/
+
+/*.completed-icon {*/
+/*    color: var(--accent-green);*/
+/*    margin-left: auto;*/
+/*}*/
+
+/*.exercise-details {*/
+/*    display: flex;*/
+/*    justify-content: space-between;*/
+/*    margin-bottom: 15px;*/
+/*    background: var(--glass-light);*/
+/*    padding: 12px;*/
+/*    border-radius: 8px;*/
+/*}*/
+
+/*.detail-item {*/
+/*    text-align: center;*/
+/*}*/
+
+/*.detail-label {*/
+/*    font-size: 0.8rem;*/
+/*    color: var(--text-gray);*/
+/*    margin-bottom: 5px;*/
+/*}*/
+
+/*.detail-value {*/
+/*    font-weight: bold;*/
+/*    font-size: 1.1rem;*/
+/*}*/
+
+/*.reps-value {*/
+/*    color: var(--accent-green);*/
+/*}*/
+
+/*.sets-value {*/
+/*    color: var(--accent-blue);*/
+/*}*/
+
+/*.difficulty {*/
+/*    display: inline-block;*/
+/*    padding: 3px 10px;*/
+/*    border-radius: 20px;*/
+/*    font-size: 0.8rem;*/
+/*    font-weight: bold;*/
+/*    margin-top: 5px;*/
+/*}*/
+
+/*.beginner {*/
+/*    background-color: rgba(123, 255, 143, 0.2);*/
+/*    color: var(--accent-green);*/
+/*}*/
+
+/*.intermediate {*/
+/*    background-color: rgba(123, 180, 255, 0.2);*/
+/*    color: var(--accent-blue);*/
+/*}*/
+
+/*.advanced {*/
+/*    background-color: rgba(255, 123, 123, 0.2);*/
+/*    color: var(--accent-red);*/
+/*}*/
+
+/*.exercise-description {*/
+/*    color: var(--text-gray);*/
+/*    margin-top: 10px;*/
+/*    font-size: 0.95rem;*/
+/*}*/
+
+/*.tips-section {*/
+/*    background: var(--glass-medium);*/
+/*    padding: 25px;*/
+/*    border-radius: 10px;*/
+/*    margin-top: 40px;*/
+/*}*/
+
+/*.tips-section h2 {*/
+/*    color: var(--pure-white);*/
+/*    margin-bottom: 15px;*/
+/*    font-size: 1.5rem;*/
+/*    display: flex;*/
+/*    align-items: center;*/
+/*    gap: 10px;*/
+/*}*/
+
+/*.tips-list {*/
+/*    list-style-type: none;*/
+/*}*/
+
+/*.tips-list li {*/
+/*    padding: 10px 0;*/
+/*    border-bottom: 1px solid var(--glass-light);*/
+/*    display: flex;*/
+/*    align-items: center;*/
+/*    gap: 10px;*/
+/*}*/
+
+/*.tips-list li:last-child {*/
+/*    border-bottom: none;*/
+/*}*/
+
+/*.tip-icon {*/
+/*    color: var(--accent-green);*/
+/*}*/
+
+/*.progress-tracker {*/
+/*    background: var(--navy-dark);*/
+/*    padding: 20px;*/
+/*    border-radius: 10px;*/
+/*    margin-top: 30px;*/
+/*}*/
+
+/*.progress-tracker h2 {*/
+/*    color: var(--pure-white);*/
+/*    margin-bottom: 15px;*/
+/*    font-size: 1.5rem;*/
+/*}*/
+
+/*.progress-bar {*/
+/*    height: 10px;*/
+/*    background: var(--glass-light);*/
+/*    border-radius: 5px;*/
+/*    margin-bottom: 15px;*/
+/*    overflow: hidden;*/
+/*}*/
+
+/*.progress-fill {*/
+/*    height: 100%;*/
+/*    background: linear-gradient(to right, var(--accent-blue), var(--accent-green));*/
+/*    width: 0%;*/
+/*    transition: width 0.5s ease;*/
+/*}*/
+
+/*.completion-text {*/
+/*    text-align: center;*/
+/*    color: var(--text-gray);*/
+/*    font-size: 0.9rem;*/
+/*}*/
+
+/*footer {*/
+/*    text-align: center;*/
+/*    margin-top: 50px;*/
+/*    padding: 20px;*/
+/*    color: var(--text-light);*/
+/*    font-size: 0.9rem;*/
+/*}*/
+
+/*!* Responsive Design *!*/
+/*!*@media (max-width: 768px) {*!*/
+/*!*    .video-grid {*!*/
+/*!*        grid-template-columns: 1fr;*!*/
+/*!*    }*!*/
+
+/*!*    h1 {*!*/
+/*!*        font-size: 2rem;*!*/
+/*!*    }*!*/
+/*!*}*!*/
+/*!*ggggggggggggggggggg*!*/
+/*!* Mobile Navigation Styles *!*/
+/*@media (max-width: 768px) {*/
+/*    .navbar {*/
+/*        position: fixed;*/
+/*        bottom: 0;*/
+/*        left: 0;*/
+/*        right: 0;*/
+/*        padding: 10px 0;*/
+/*        border-radius: 20px 20px 0 0;*/
+/*        box-shadow: 0 -5px 20px rgba(0, 0, 0, 0.3);*/
+/*    }*/
+
+/*    .nav-container {*/
+/*        justify-content: space-around;*/
+/*        overflow-x: visible;*/
+/*        padding: 0 10px;*/
+/*    }*/
+
+/*    .nav-menu {*/
+/*        width: 100%;*/
+/*        justify-content: space-around;*/
+/*        gap: 5px;*/
+/*    }*/
+
+/*    .nav-item {*/
+/*        flex: 1;*/
+/*        min-width: 0;*/
+/*    }*/
+
+/*    .nav-link {*/
+/*        flex-direction: column;*/
+/*        padding: 8px 5px;*/
+/*        font-size: 0.7rem;*/
+/*        gap: 5px;*/
+/*        border-radius: 12px;*/
+/*        background-color: rgba(255, 255, 255, 0.05);*/
+/*        text-align: center;*/
+/*        height: 100%;*/
+/*    }*/
+
+/*    .nav-link i {*/
+/*        font-size: 1.2rem;*/
+/*        margin-bottom: 2px;*/
+/*    }*/
+
+/*    !* Active state adjustments *!*/
+/*    .nav-link.active {*/
+/*        transform: translateY(-8px);*/
+/*        box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);*/
+/*    }*/
+
+/*    .nav-link.active.arm-shoulder {*/
+/*        background-color: #4CAF50;*/
+/*    }*/
+
+/*    .nav-link.active.back-chest {*/
+/*        background-color: #2196F3;*/
+/*    }*/
+
+/*    .nav-link.active.leg-exercises {*/
+/*        background-color: #FF9800;*/
+/*    }*/
+
+/*    .nav-link.active.abdominal {*/
+/*        background-color: #9C27B0;*/
+/*    }*/
+
+/*    !* Add padding to body to account for fixed navbar *!*/
+/*    body {*/
+/*        padding-bottom: 80px;*/
+/*    }*/
+/*}*/
+
+/*!* For very small screens (adjust icon sizes) *!*/
+/*@media (max-width: 480px) {*/
+/*    .nav-link i {*/
+/*        font-size: 1rem;*/
+/*    }*/
+
+/*    .nav-link {*/
+/*        font-size: 0.6rem;*/
+/*        padding: 6px 2px;*/
+/*    }*/
+/*}*/
+
+/*!* Add a nice transition for the navbar *!*/
+/*.navbar {*/
+/*    transition: all 0.3s ease;*/
+/*}*/
+/*!*ggggggggggggggggggg*!*/
+
+/*!* Animation for exercise cards *!*/
+/*@keyframes fadeInUp {*/
+/*    from {*/
+/*        opacity: 0;*/
+/*        transform: translateY(20px);*/
+/*    }*/
+/*    to {*/
+/*        opacity: 1;*/
+/*        transform: translateY(0);*/
+/*    }*/
+/*}*/
+
+/*.exercise-card {*/
+/*    animation: fadeInUp 0.5s ease forwards;*/
+/*    opacity: 0;*/
+/*}*/
+
+/*.exercise-card:nth-child(1) { animation-delay: 0.1s; }*/
+/*.exercise-card:nth-child(2) { animation-delay: 0.2s; }*/
+/*.exercise-card:nth-child(3) { animation-delay: 0.3s; }*/
+/*.exercise-card:nth-child(4) { animation-delay: 0.4s; }*/
+/*.exercise-card:nth-child(5) { animation-delay: 0.5s; }*/
+/*.exercise-card:nth-child(6) { animation-delay: 0.6s; }*/
+/*.exercise-card:nth-child(7) { animation-delay: 0.7s; }*/
+/*.exercise-card:nth-child(8) { animation-delay: 0.8s; }*/
+/*.exercise-card:nth-child(9) { animation-delay: 0.9s; }*/
+/*.exercise-card:nth-child(10) { animation-delay: 1.0s; }*/
+/*.exercise-card:nth-child(11) { animation-delay: 1.1s; }*/
+/*.exercise-card:nth-child(12) { animation-delay: 1.2s; }*/
+/*.exercise-card:nth-child(13) { animation-delay: 1.3s; }*/
+/*.exercise-card:nth-child(14) { animation-delay: 1.4s; }*/
+/*.exercise-card:nth-child(15) { animation-delay: 1.5s; }*/
+/*.exercise-card:nth-child(16) { animation-delay: 1.6s; }*/
+/*.exercise-card:nth-child(17) { animation-delay: 1.7s; }*/
+/*.exercise-card:nth-child(18) { animation-delay: 1.8s; }*/
+
+/*!* HIIT Workouts CSS - based on strength.css with HIIT-specific adjustments *!*/
+/*:root {*/
+/*    --dark-bg: rgba(0, 0, 0, 0.9);*/
+/*    --navy-dark: #1a1a2e;*/
+/*    --navy-light: #16213e;*/
+/*    --pure-white: white;*/
+/*    --text-light: #a1a1a1;*/
+/*    --glass-light: rgba(255, 255, 255, 0.1);*/
+/*    --glass-medium: rgba(255, 255, 255, 0.2);*/
+/*    --text-gray: #b8b8b8;*/
+/*    --accent-red: #ff7b7b;*/
+/*    --accent-blue: #7bb4ff;*/
+/*    --accent-green: #7bff8f;*/
+/*    --accent-orange: #ffb37b;*/
+/*    --icon-gray: #aaa;*/
+/*}*/
+
+/** {*/
+/*    margin: 0;*/
+/*    padding: 0;*/
+/*    box-sizing: border-box;*/
+/*    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;*/
+/*}*/
+
+/*body {*/
+/*    background: var(--dark-bg);*/
+/*    color: var(--pure-white);*/
+/*    padding: 20px;*/
+/*    line-height: 1.6;*/
+/*}*/
+
+/*!*header {*!*/
+/*!*    text-align: center;*!*/
+/*!*    margin-bottom: 30px;*!*/
+/*!*    padding: 20px 0;*!*/
+/*!*    background: var(--navy-dark);*!*/
+/*!*    border-radius: 10px;*!*/
+/*!*    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);*!*/
+/*!*}*!*/
+
+/*!*!* Navigation Bar Styles *!*!*/
+/*!*.navbar {*!*/
+/*!*    background: linear-gradient(to right, #1a1a2e, #16213e);*!*/
+/*!*    padding: 15px 0;*!*/
+/*!*    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);*!*/
+/*!*    z-index: 100;*!*/
+/*!*}*!*/
+
+/*!*.nav-container {*!*/
+/*!*    display: flex;*!*/
+/*!*    justify-content: flex-end; !* Align courses button to right *!*!*/
+/*!*    max-width: 1200px;*!*/
+/*!*    margin: 0 auto;*!*/
+/*!*    padding: 0 20px;*!*/
+/*!*}*!*/
+
+/*!*.nav-menu {*!*/
+/*!*    display: flex;*!*/
+/*!*    gap: 10px;*!*/
+/*!*    list-style: none;*!*/
+/*!*    margin: 0;*!*/
+/*!*    padding: 0;*!*/
+/*!*}*!*/
+
+/*!*.nav-item {*!*/
+/*!*    position: relative;*!*/
+/*!*}*!*/
+
+/*!*.nav-link {*!*/
+/*!*    color: white;*!*/
+/*!*    text-decoration: none;*!*/
+/*!*    padding: 12px 20px;*!*/
+/*!*    border-radius: 6px;*!*/
+/*!*    font-weight: 600;*!*/
+/*!*    font-size: 1rem;*!*/
+/*!*    transition: all 0.3s ease;*!*/
+/*!*    display: flex;*!*/
+/*!*    align-items: center;*!*/
+/*!*    gap: 8px;*!*/
+/*!*    background-color: rgba(255, 255, 255, 0.1);*!*/
+/*!*}*!*/
+
+/*!*.nav-link:hover {*!*/
+/*!*    background-color: rgba(255, 255, 255, 0.2);*!*/
+/*!*    transform: translateY(-2px);*!*/
+/*!*}*!*/
+
+/*!*.nav-link i {*!*/
+/*!*    font-size: 1.1rem;*!*/
+/*!*}*!*/
+/*!* [Previous CSS rules remain the same until the header section] *!*/
+
+/*header {*/
+/*    background: var(--navy-dark);*/
+/*    border-radius: 10px;*/
+/*    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);*/
+/*    margin-bottom: 30px;*/
+/*    padding: 20px;*/
+/*}*/
+
+/*.header-container {*/
+/*    display: flex;*/
+/*    justify-content: space-between;*/
+/*    align-items: center;*/
+/*    max-width: 1200px;*/
+/*    margin: 0 auto;*/
+/*}*/
+
+/*.header-content {*/
+/*    flex: 1;*/
+/*}*/
+
+/*.header-nav {*/
+/*    margin-left: 20px;*/
+/*}*/
+
+/*.nav-link {*/
+/*    color: white;*/
+/*    text-decoration: none;*/
+/*    padding: 12px 20px;*/
+/*    border-radius: 6px;*/
+/*    font-weight: 600;*/
+/*    font-size: 1rem;*/
+/*    transition: all 0.3s ease;*/
+/*    display: flex;*/
+/*    align-items: center;*/
+/*    gap: 8px;*/
+/*    background-color: rgba(255, 255, 255, 0.1);*/
+/*}*/
+
+/*.nav-link:hover {*/
+/*    background-color: rgba(255, 255, 255, 0.2);*/
+/*    transform: translateY(-2px);*/
+/*}*/
+
+/*.nav-link i {*/
+/*    font-size: 1.1rem;*/
+/*}*/
+
+/*h1 {*/
+/*    font-size: 2.5rem;*/
+/*    margin-bottom: 10px;*/
+/*    background: linear-gradient(to right, var(--accent-orange), var(--accent-red));*/
+/*    -webkit-background-clip: text;*/
+/*    background-clip: text;*/
+/*    color: transparent;*/
+/*    display: flex;*/
+/*    justify-content: center;*/
+/*    align-items: center;*/
+/*    gap: 10px;*/
+/*}*/
+
+/*.subtitle {*/
+/*    color: var(--text-light);*/
+/*    font-size: 1.1rem;*/
+/*}*/
+
+/*.video-grid {*/
+/*    display: grid;*/
+/*    grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));*/
+/*    gap: 25px;*/
+/*    margin-bottom: 40px;*/
+/*}*/
+
+/*.exercise-card {*/
+/*    background: var(--navy-light);*/
+/*    border-radius: 10px;*/
+/*    overflow: hidden;*/
+/*    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.4);*/
+/*    transition: transform 0.3s ease, box-shadow 0.3s ease;*/
+/*    cursor: pointer;*/
+/*}*/
+
+/*.exercise-card:hover {*/
+/*    transform: translateY(-5px);*/
+/*    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.5);*/
+/*}*/
+
+/*.exercise-card.completed {*/
+/*    border: 2px solid var(--accent-green);*/
+/*}*/
+
+/*.video-container {*/
+/*    position: relative;*/
+/*    padding-top: 100%;*/
+/*}*/
+
+/*video {*/
+/*    position: absolute;*/
+/*    top: 0;*/
+/*    left: 0;*/
+/*    width: 100%;*/
+/*    height: 100%;*/
+/*    object-fit: cover;*/
+/*}*/
+
+/*.exercise-info {*/
+/*    padding: 20px;*/
+/*}*/
+
+/*.exercise-title {*/
+/*    font-size: 1.3rem;*/
+/*    margin-bottom: 15px;*/
+/*    color: var(--pure-white);*/
+/*    display: flex;*/
+/*    align-items: center;*/
+/*    gap: 10px;*/
+/*}*/
+
+/*.completed-icon {*/
+/*    color: var(--accent-green);*/
+/*    margin-left: auto;*/
+/*}*/
+
+/*.exercise-details {*/
+/*    display: flex;*/
+/*    justify-content: space-between;*/
+/*    margin-bottom: 15px;*/
+/*    background: var(--glass-light);*/
+/*    padding: 12px;*/
+/*    border-radius: 8px;*/
+/*}*/
+
+/*.detail-item {*/
+/*    text-align: center;*/
+/*}*/
+
+/*.detail-label {*/
+/*    font-size: 0.8rem;*/
+/*    color: var(--text-gray);*/
+/*    margin-bottom: 5px;*/
+/*}*/
+
+/*.detail-value {*/
+/*    font-weight: bold;*/
+/*    font-size: 1.1rem;*/
+/*}*/
+
+/*.reps-value {*/
+/*    color: var(--accent-green);*/
+/*}*/
+
+/*.sets-value {*/
+/*    color: var(--accent-blue);*/
+/*}*/
+
+/*.difficulty {*/
+/*    display: inline-block;*/
+/*    padding: 3px 10px;*/
+/*    border-radius: 20px;*/
+/*    font-size: 0.8rem;*/
+/*    font-weight: bold;*/
+/*    margin-top: 5px;*/
+/*}*/
+
+/*.beginner {*/
+/*    background-color: rgba(123, 255, 143, 0.2);*/
+/*    color: var(--accent-green);*/
+/*}*/
+
+/*.intermediate {*/
+/*    background-color: rgba(123, 180, 255, 0.2);*/
+/*    color: var(--accent-blue);*/
+/*}*/
+
+/*.advanced {*/
+/*    background-color: rgba(255, 123, 123, 0.2);*/
+/*    color: var(--accent-red);*/
+/*}*/
+
+/*.exercise-description {*/
+/*    color: var(--text-gray);*/
+/*    margin-top: 10px;*/
+/*    font-size: 0.95rem;*/
+/*}*/
+
+/*.tips-section {*/
+/*    background: var(--glass-medium);*/
+/*    padding: 25px;*/
+/*    border-radius: 10px;*/
+/*    margin-top: 40px;*/
+/*}*/
+
+/*.tips-section h2 {*/
+/*    color: var(--pure-white);*/
+/*    margin-bottom: 15px;*/
+/*    font-size: 1.5rem;*/
+/*    display: flex;*/
+/*    align-items: center;*/
+/*    gap: 10px;*/
+/*}*/
+
+/*.tips-list {*/
+/*    list-style-type: none;*/
+/*}*/
+
+/*.tips-list li {*/
+/*    padding: 10px 0;*/
+/*    border-bottom: 1px solid var(--glass-light);*/
+/*    display: flex;*/
+/*    align-items: center;*/
+/*    gap: 10px;*/
+/*}*/
+
+/*.tips-list li:last-child {*/
+/*    border-bottom: none;*/
+/*}*/
+
+/*.tip-icon {*/
+/*    color: var(--accent-green);*/
+/*}*/
+
+/*.progress-tracker {*/
+/*    background: var(--navy-dark);*/
+/*    padding: 20px;*/
+/*    border-radius: 10px;*/
+/*    margin-top: 30px;*/
+/*}*/
+
+/*.progress-tracker h2 {*/
+/*    color: var(--pure-white);*/
+/*    margin-bottom: 15px;*/
+/*    font-size: 1.5rem;*/
+/*}*/
+
+/*.progress-bar {*/
+/*    height: 10px;*/
+/*    background: var(--glass-light);*/
+/*    border-radius: 5px;*/
+/*    margin-bottom: 15px;*/
+/*    overflow: hidden;*/
+/*}*/
+
+/*.progress-fill {*/
+/*    height: 100%;*/
+/*    background: linear-gradient(to right, var(--accent-orange), var(--accent-red));*/
+/*    width: 0%;*/
+/*    transition: width 0.5s ease;*/
+/*}*/
+
+/*.completion-text {*/
+/*    text-align: center;*/
+/*    color: var(--text-gray);*/
+/*    font-size: 0.9rem;*/
+/*}*/
+
+/*footer {*/
+/*    text-align: center;*/
+/*    margin-top: 50px;*/
+/*    padding: 20px;*/
+/*    color: var(--text-light);*/
+/*    font-size: 0.9rem;*/
+/*}*/
+
+/*!* Mobile Navigation Styles *!*/
+/*@media (max-width: 768px) {*/
+/*    .navbar {*/
+/*        position: fixed;*/
+/*        bottom: 0;*/
+/*        left: 0;*/
+/*        right: 0;*/
+/*        padding: 10px 0;*/
+/*        border-radius: 20px 20px 0 0;*/
+/*        box-shadow: 0 -5px 20px rgba(0, 0, 0, 0.3);*/
+/*    }*/
+
+/*    .nav-container {*/
+/*        justify-content: space-around;*/
+/*        overflow-x: visible;*/
+/*        padding: 0 10px;*/
+/*    }*/
+
+/*    .nav-menu {*/
+/*        width: 100%;*/
+/*        justify-content: space-around;*/
+/*        gap: 5px;*/
+/*    }*/
+
+/*    .nav-item {*/
+/*        flex: 1;*/
+/*        min-width: 0;*/
+/*    }*/
+
+/*    .nav-link {*/
+/*        flex-direction: column;*/
+/*        padding: 8px 5px;*/
+/*        font-size: 0.7rem;*/
+/*        gap: 5px;*/
+/*        border-radius: 12px;*/
+/*        background-color: rgba(255, 255, 255, 0.05);*/
+/*        text-align: center;*/
+/*        height: 100%;*/
+/*    }*/
+
+/*    .nav-link i {*/
+/*        font-size: 1.2rem;*/
+/*        margin-bottom: 2px;*/
+/*    }*/
+
+/*    !* Active state adjustments *!*/
+/*    .nav-link.active {*/
+/*        transform: translateY(-8px);*/
+/*        box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);*/
+/*    }*/
+
+/*    .nav-link.active.arm-shoulder {*/
+/*        background-color: #4CAF50;*/
+/*    }*/
+
+/*    .nav-link.active.back-chest {*/
+/*        background-color: #2196F3;*/
+/*    }*/
+
+/*    .nav-link.active.leg-exercises {*/
+/*        background-color: #FF9800;*/
+/*    }*/
+
+/*    .nav-link.active.abdominal {*/
+/*        background-color: #9C27B0;*/
+/*    }*/
+
+/*    !* Add padding to body to account for fixed navbar *!*/
+/*    body {*/
+/*        padding-bottom: 80px;*/
+/*    }*/
+/*}*/
+
+/*!* For very small screens (adjust icon sizes) *!*/
+/*@media (max-width: 480px) {*/
+/*    .nav-link i {*/
+/*        font-size: 1rem;*/
+/*    }*/
+
+/*    .nav-link {*/
+/*        font-size: 0.6rem;*/
+/*        padding: 6px 2px;*/
+/*    }*/
+/*}*/
+
+/*!* Add a nice transition for the navbar *!*/
+/*.navbar {*/
+/*    transition: all 0.3s ease;*/
+/*}*/
+/*!*ggggggggggggggggggg*!*/
+
+/*!* Animation for exercise cards *!*/
+/*@keyframes fadeInUp {*/
+/*    from {*/
+/*        opacity: 0;*/
+/*        transform: translateY(20px);*/
+/*    }*/
+/*    to {*/
+/*        opacity: 1;*/
+/*        transform: translateY(0);*/
+/*    }*/
+/*}*/
+
+/*.exercise-card {*/
+/*    animation: fadeInUp 0.5s ease forwards;*/
+/*    opacity: 0;*/
+/*}*/
+
+/*.exercise-card:nth-child(1) { animation-delay: 0.1s; }*/
+/*.exercise-card:nth-child(2) { animation-delay: 0.2s; }*/
+/*.exercise-card:nth-child(3) { animation-delay: 0.3s; }*/
+/*.exercise-card:nth-child(4) { animation-delay: 0.4s; }*/
+/*.exercise-card:nth-child(5) { animation-delay: 0.5s; }*/
+/*.exercise-card:nth-child(6) { animation-delay: 0.6s; }*/
+/*.exercise-card:nth-child(7) { animation-delay: 0.7s; }*/
+/*.exercise-card:nth-child(8) { animation-delay: 0.8s; }*/
+/*.exercise-card:nth-child(9) { animation-delay: 0.9s; }*/
+/*.exercise-card:nth-child(10) { animation-delay: 1.0s; }*/
+/*.exercise-card:nth-child(11) { animation-delay: 1.1s; }*/
+/*.exercise-card:nth-child(12) { animation-delay: 1.2s; }*/
+/*.exercise-card:nth-child(13) { animation-delay: 1.3s; }*/
+/*.exercise-card:nth-child(14) { animation-delay: 1.4s; }*/
+/*.exercise-card:nth-child(15) { animation-delay: 1.5s; }*/
+/*.exercise-card:nth-child(16) { animation-delay: 1.6s; }*/
+/*.exercise-card:nth-child(17) { animation-delay: 1.7s; }*/
+/*.exercise-card:nth-child(18) { animation-delay: 1.8s; }*/
+
+/* HIIT Workouts CSS - based on strength.css with HIIT-specific adjustments */
+:root {
+    --dark-bg: rgba(0, 0, 0, 0.9);
+    --navy-dark: #1a1a2e;
+    --navy-light: #16213e;
+    --pure-white: white;
+    --text-light: #a1a1a1;
+    --glass-light: rgba(255, 255, 255, 0.1);
+    --glass-medium: rgba(255, 255, 255, 0.2);
+    --text-gray: #b8b8b8;
+    --accent-red: #ff7b7b;
+    --accent-blue: #7bb4ff;
+    --accent-green: #7bff8f;
+    --accent-orange: #ffb37b;
+    --icon-gray: #aaa;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background: var(--dark-bg);
+    color: var(--pure-white);
+    padding: 20px;
+    line-height: 1.6;
+}
+
+header {
+    text-align: center;
+    background: var(--navy-dark);
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+    padding: 20px;
+    margin-bottom: 30px;
+}
+
+.header-wrapper {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.header-content {
+    flex: 1;
+}
+
+.courses-btn-container {
+    margin-left: 20px;
+}
+
+.courses-btn {
+    color: white;
+    text-decoration: none;
+    padding: 12px 20px;
+    border-radius: 6px;
+    font-weight: 600;
+    font-size: 1rem;
+    transition: all 0.3s ease;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    background-color: rgba(255, 255, 255, 0.1);
+}
+
+.courses-btn:hover {
+    background-color: rgba(255, 255, 255, 0.2);
+    transform: translateY(-2px);
+}
+
+.courses-btn i {
+    font-size: 1.1rem;
+}
+
+h1 {
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+    background: linear-gradient(to right, #b24592, #f15f79); /* Purple to Rose */
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+
+.subtitle {
+    color: var(--text-light);
+    font-size: 1.1rem;
+}
+
+.video-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+    gap: 25px;
+    margin-bottom: 40px;
+}
+
+.exercise-card {
+    background: var(--navy-light);
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.4);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    cursor: pointer;
+}
+
+.exercise-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.5);
+}
+
+.exercise-card.completed {
+    border: 2px solid var(--accent-green);
+}
+
+.video-container {
+    position: relative;
+    padding-top: 100%;
+}
+
+video {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.exercise-info {
+    padding: 20px;
+}
+
+.exercise-title {
+    font-size: 1.3rem;
+    margin-bottom: 15px;
+    color: var(--pure-white);
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.completed-icon {
+    color: var(--accent-green);
+    margin-left: auto;
+}
+
+.exercise-details {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 15px;
+    background: var(--glass-light);
+    padding: 12px;
+    border-radius: 8px;
+}
+
+.detail-item {
+    text-align: center;
+}
+
+.detail-label {
+    font-size: 0.8rem;
+    color: var(--text-gray);
+    margin-bottom: 5px;
+}
+
+.detail-value {
+    font-weight: bold;
+    font-size: 1.1rem;
+}
+
+.reps-value {
+    color: var(--accent-green);
+}
+
+.sets-value {
+    color: var(--accent-blue);
+}
+
+.difficulty {
+    display: inline-block;
+    padding: 3px 10px;
+    border-radius: 20px;
+    font-size: 0.8rem;
+    font-weight: bold;
+    margin-top: 5px;
+}
+
+.beginner {
+    background-color: rgba(123, 255, 143, 0.2);
+    color: var(--accent-green);
+}
+
+.intermediate {
+    background-color: rgba(123, 180, 255, 0.2);
+    color: var(--accent-blue);
+}
+
+.advanced {
+    background-color: rgba(255, 123, 123, 0.2);
+    color: var(--accent-red);
+}
+
+.exercise-description {
+    color: var(--text-gray);
+    margin-top: 10px;
+    font-size: 0.95rem;
+}
+
+.tips-section {
+    background: var(--glass-medium);
+    padding: 25px;
+    border-radius: 10px;
+    margin-top: 40px;
+}
+
+.tips-section h2 {
+    color: var(--pure-white);
+    margin-bottom: 15px;
+    font-size: 1.5rem;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.tips-list {
+    list-style-type: none;
+}
+
+.tips-list li {
+    padding: 10px 0;
+    border-bottom: 1px solid var(--glass-light);
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.tips-list li:last-child {
+    border-bottom: none;
+}
+
+.tip-icon {
+    color: var(--accent-green);
+}
+
+.progress-tracker {
+    background: var(--navy-dark);
+    padding: 20px;
+    border-radius: 10px;
+    margin-top: 30px;
+}
+
+.progress-tracker h2 {
+    color: var(--pure-white);
+    margin-bottom: 15px;
+    font-size: 1.5rem;
+}
+
+.progress-bar {
+    height: 10px;
+    background: var(--glass-light);
+    border-radius: 5px;
+    margin-bottom: 15px;
+    overflow: hidden;
+}
+
+.progress-fill {
+    height: 100%;
+    background: linear-gradient(to right, #b24592, #f15f79); /* Purple to Rose */
+    width: 0%;
+    transition: width 0.5s ease;
+}
+
+.completion-text {
+    text-align: center;
+    color: var(--text-gray);
+    font-size: 0.9rem;
+}
+
+footer {
+    text-align: center;
+    margin-top: 50px;
+    padding: 20px;
+    color: var(--text-light);
+    font-size: 0.9rem;
+}
+
+/* Mobile Navigation Styles */
+@media (max-width: 768px) {
+    .header-wrapper {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .courses-btn-container {
+        margin: 15px 0 0 0;
+    }
+
+    .courses-btn {
+        padding: 10px 15px;
+    }
+
+    body {
+        padding-bottom: 20px;
+    }
+}
+
+/* Animation for exercise cards */
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.exercise-card {
+    animation: fadeInUp 0.5s ease forwards;
+    opacity: 0;
+}
+
+.exercise-card:nth-child(1) { animation-delay: 0.1s; }
+.exercise-card:nth-child(2) { animation-delay: 0.2s; }
+.exercise-card:nth-child(3) { animation-delay: 0.3s; }
+.exercise-card:nth-child(4) { animation-delay: 0.4s; }
+.exercise-card:nth-child(5) { animation-delay: 0.5s; }
+.exercise-card:nth-child(6) { animation-delay: 0.6s; }
+.exercise-card:nth-child(7) { animation-delay: 0.7s; }
+.exercise-card:nth-child(8) { animation-delay: 0.8s; }
+.exercise-card:nth-child(9) { animation-delay: 0.9s; }
+.exercise-card:nth-child(10) { animation-delay: 1.0s; }
+.exercise-card:nth-child(11) { animation-delay: 1.1s; }
+.exercise-card:nth-child(12) { animation-delay: 1.2s; }
+.exercise-card:nth-child(13) { animation-delay: 1.3s; }
+.exercise-card:nth-child(14) { animation-delay: 1.4s; }
+.exercise-card:nth-child(15) { animation-delay: 1.5s; }
+.exercise-card:nth-child(16) { animation-delay: 1.6s; }
+.exercise-card:nth-child(17) { animation-delay: 1.7s; }
+.exercise-card:nth-child(18) { animation-delay: 1.8s; }
